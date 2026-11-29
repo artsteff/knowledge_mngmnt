@@ -35,6 +35,53 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-11-29T16:00:57.621805+00:00",
+      "tg_message_ids": [
+        398
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:DPDk-sxFV7o",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs",
+            "metadata-missing:UTbos4lQEUY"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "izuAcwXLDso",
+          "url": "https://youtu.be/izuAcwXLDso",
+          "title": "Coding is solved: Now what do we do? | Simon Willison",
+          "author": "Lenny's Podcast",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Simon Willison on how AI changed software engineering in 2025—game development as the inflection point, prompt injection as solved, managing AI agents like team leads, and the \"deep blue\" existential moment hitting engineers. Covers predictions for 2027, the need for engineers to have marketing co-founders, and why harder problems now favor AI.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "dx9WXeDSg7I",
+          "url": "https://youtu.be/dx9WXeDSg7I",
+          "title": "Inside Snowflake's 2,500-Engineer AI Software Factory | Vivek Raghunathan",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Snowflake's VP Eng on scaling a 2,500-person org with AI — how they embraced tool chaos, what breaks when code output doubles (testing systems \"keeling over\"), why they shifted to \"software factories\" instead of individual coding, and how PM/design/eng roles are blurring as a result. Live demo of agents running daily work.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
