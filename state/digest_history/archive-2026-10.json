@@ -4237,5 +4237,963 @@
         }
       }
     ]
+  },
+  "2026-10-27": {
+    "runs": [
+      {
+        "run_at": "2026-10-27T03:00:22.625193+00:00",
+        "tg_message_ids": [
+          283
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "4KUF9qIpYTs",
+            "url": "https://youtu.be/4KUF9qIpYTs",
+            "title": "Healthcare Pricing Is Impossible Without LLMs | TJ Parker",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "TJ Parker (General Medicine CEO) on parsing insurance PDFs with LLMs to surface copays, Walmart partnership mechanics, why insurance structures won't change for 5 years, and autonomous agents transacting care directly.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-27T11:00:24.272040+00:00",
+        "tg_message_ids": [
+          284
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "gDQr0AT561A",
+            "url": "https://youtu.be/gDQr0AT561A",
+            "title": "Cybersecurity Must Be Rewritten Within Years | Alex Stamos",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Alex Stamos (Cognition CSO, ex-Facebook/Yahoo) argues open-weight models create a cybersecurity inflection point where attackers on cheap hardware outpace defenders using expensive frontier models; discusses Cognition's Devin Security approach to automated bug fixing.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-27T15:00:24.219409+00:00",
+        "tg_message_ids": [
+          285
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "dt5s2WagX4M",
+            "url": "https://youtu.be/dt5s2WagX4M",
+            "title": "AI Agents Will Negotiate Hiring Directly | a16z",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "a16z on agent-to-agent negotiation via MCP protocols and how autonomous agents will displace traditional recruiting networks; includes Cosign Awards launch and discussion of talent graph mapping.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-27T19:00:29.852235+00:00",
+        "tg_message_ids": [
+          286
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "Au_x7IRClH4",
+            "url": "https://youtu.be/Au_x7IRClH4",
+            "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 1,
+            "hook": "MrBeast's virality head + YouTube's discovery director on dynamic thumbnails, A/B testing mechanics (titles + intros + traffic source packaging), algorithm ranking beyond CTR, and back-catalog optimization—with concrete examples of when non-face thumbnails outperform and how custom feeds work.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-10-26": {
+    "runs": [
+      {
+        "run_at": "2026-10-26T15:00:45.770758+00:00",
+        "tg_message_ids": [
+          280
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "zF-J3rMbzZw",
+            "url": "https://youtu.be/zF-J3rMbzZw",
+            "title": "How Reddit’s designers build ultra-realistic prototypes with Figma + Cursor",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Reddit built Reddit Proto, an in-house prototyping harness that maps design system to production code via custom MCP; 700+ prototypes live; workflow: Figma annotation → Cursor edit → draft PR; real data instead of mocks; leadership review and handoff mechanics shown.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "eojywvxqoLc",
+            "url": "https://youtu.be/eojywvxqoLc",
+            "title": "The New Full-Stack Designer",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Shopify's design studio lead walks through his process on recent shipped work (admin redesign, Sidekick), a grass shader weekend project, and reviews five submitted websites focusing on motion, interactivity, and conversion patterns.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-26T19:00:28.861569+00:00",
+        "tg_message_ids": [
+          281
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "sxizdQ2hRfk",
+            "url": "https://youtu.be/sxizdQ2hRfk",
+            "title": "Instagram CEO Reveals Biggest Update Yet",
+            "author": "Colin and Samir",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Adam Mosseri discusses Instagram's shift to long-form horizontal video, monetization mechanics for creators, ranking factors (watch time, engagement), carousel performance, and AI accounts/agents on the platform — with tactical detail on discovery and creator career viability.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-26T23:00:21.549160+00:00",
+        "tg_message_ids": [
+          282
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "eCuVMIQUrPQ",
+            "url": "https://youtu.be/eCuVMIQUrPQ",
+            "title": "Only AI Can Build the Next AI | Richard Socher",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Richard Socher on building Flint, an open-source coding model developed by autonomous AI researchers; covers recursive self-improvement via open-ended search vs. narrow goals, and the policy debate around self-improving AI.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-10-25": {
+    "runs": [
+      {
+        "run_at": "2026-10-25T15:00:55.606315+00:00",
+        "tg_message_ids": [
+          278
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 5,
+            "scored_to_backlog": 4,
+            "backlog_size": 4,
+            "posting": 4,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "19qrLchbQEc",
+            "url": "https://youtu.be/19qrLchbQEc",
+            "title": "An 86-minute guide to finding PMF | Rob Snyder (Author, The Power of Pull)",
+            "author": "Lenny's Podcast",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Rob Snyder's PULL framework for early-stage PMF (Project, Unavoidable, List of options, Limitations); cold outreach tactics, first sales calls, pricing mechanics, and applying the framework inside established companies. 86 minutes covering idea validation through first customers.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "MC1g2fHYC88",
+            "url": "https://youtu.be/MC1g2fHYC88",
+            "title": "How to Make Amazing Videos with Claude and HyperFrames | Jake Moran",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Claude + HyperFrames workflow for video editing; demos launch video structure (hook/context/payoff/brand), style copying, AI avatars, and frame-level feedback loops. Local model (Parakeet) for accurate cuts.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "MC1g2fHYC88",
+            "url": "https://youtu.be/MC1g2fHYC88",
+            "title": "How to Make Amazing Videos with Claude and HyperFrames | Jake Moran",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Demonstrates Claude + HyperFrames workflow for video editing (launch videos, shorts, tutorials); covers prompt techniques, local models (Parakeet), editing patterns (hook/context/payoff structure), style transfer, and frame-based feedback loops.",
+            "card_slug": null
+          },
+          "4": {
+            "adapter": "youtube",
+            "source_id": "c7jGXPEY54k",
+            "url": "https://youtu.be/c7jGXPEY54k",
+            "title": "30 Cheat Codes to Beat Every Level of Life",
+            "author": "Daniel Pink",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Daniel Pink shares 30 life \"cheat codes\" across decisions, people, productivity, work, and life — collected over years, downloadable as a single-page reference.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-25T19:00:34.202114+00:00",
+        "tg_message_ids": [
+          279
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "9iABRJcgVp4",
+            "url": "https://youtu.be/9iABRJcgVp4",
+            "title": "OpenAI Math Breakthroughs Show We Are Near Full RSI | Prinz",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Discussion of OpenAI's recent math breakthroughs, timeline estimates for recursive self-improvement (RSI), whether RSI can address current LLM limitations (\"jaggedness\"), and why LLMs produce legal errors. Compares AI risk trajectory to early COVID-19 signals.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-10-29": {
+    "runs": [
+      {
+        "run_at": "2026-10-29T03:00:20.695282+00:00",
+        "tg_message_ids": [
+          293
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "WGmjmPtJTOo",
+            "url": "https://youtu.be/WGmjmPtJTOo",
+            "title": "Non-Engineers Are Now Shipping Code With Agents | Alli Pope",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Alli Pope (Vercel → Factory) on how autonomous engineering agents are changing developer tooling workflows, why investors are joining AI devtools startups full-time, and whether brand defensibility survives in an agent-first market.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-29T15:00:46.914801+00:00",
+        "tg_message_ids": [
+          294
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "c-9hspqS024",
+            "url": "https://youtu.be/c-9hspqS024",
+            "title": "Fully Automated AI Researchers Coming in Next Year | Nick Beckstead",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Nick Beckstead (Secure AI Project) on frontier AI safety regulation — compute limits as a control mechanism, gaps in current law exposed by Hugging Face incident, California's third-party audit order, and timeline acceleration from automated AI research.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-29T19:00:33.898427+00:00",
+        "tg_message_ids": [
+          295
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "WhXPoUVdGcg",
+            "url": "https://youtu.be/WhXPoUVdGcg",
+            "title": "4 Conversation Habits That Make You Unforgettable",
+            "author": "Sandeep Swadia",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Communication skills for deeper conversations: overcoming social anxiety, the \"Liking Gap,\" follow-up question patterns, emotional boundaries (\"Three Emotional Rooms\"), and conflict de-escalation.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-29T23:00:21.522335+00:00",
+        "tg_message_ids": [
+          296
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "gJZLJSIEbtQ",
+            "url": "https://youtu.be/gJZLJSIEbtQ",
+            "title": "Why Closed AI Providers Block Cyber Defense | Sagar Vaze",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Mistral research scientist discusses Mistral Large 4 (1T parameter multimodal model), on-policy distillation for token efficiency, enterprise fine-tuning vs closed models, and open-weight advantages for avoiding provider lockout in cyber defense.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-10-28": {
+    "runs": [
+      {
+        "run_at": "2026-10-28T03:00:21.736356+00:00",
+        "tg_message_ids": [
+          287
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "rBP_FVjWYVg",
+            "url": "https://youtu.be/rBP_FVjWYVg",
+            "title": "AI Cannot Invent Good Hypotheses | Greg Kamradt",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Greg Kamradt (ARC Prize Foundation President) discusses why OpenAI's Astra achieved 99% accuracy on ARC-AGI-3, what that saturation reveals about current LLM scaling limits, and what properties next-generation AI benchmarks need to avoid being gamed by memorization or hill-climbing.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-28T07:00:26.836495+00:00",
+        "tg_message_ids": [
+          288
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "vAANNpTXD9E",
+            "url": "https://youtu.be/vAANNpTXD9E",
+            "title": "AI Outperforms Junior Accountants on Real Work | Edward Hu",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Edward Hu (Mercor, ex-OpenAI) discusses how frontier model benchmarks fail in practice, why models outperform junior professionals on retrieval tasks while gaming evals, and Mercor's shift from data delivery to open-source model training and economic impact measurement.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-28T11:00:34.202218+00:00",
+        "tg_message_ids": [
+          289
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "I2UR4asz-RE",
+            "url": "https://youtu.be/I2UR4asz-RE",
+            "title": "AI Startups Locked Out of Compute in 6 Months | Evan Conrad",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "SF Compute CEO Evan Conrad on the mechanics of the AI compute shortage — why startups face soaring prepayment requirements, how hardware risk concentrates like 2008 systemic risk, and what credit market evolution is needed. Includes SF Compute's forwards market approach.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-28T15:00:41.952872+00:00",
+        "tg_message_ids": [
+          290
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "hnCoQ5wB-GU",
+            "url": "https://youtu.be/hnCoQ5wB-GU",
+            "title": "I tested 4 AI agents on 9 real tasks. Here’s who won.",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Benchmark of 4 AI agents (Grok Bot, Dot, Muse, Claude Duet) across 9 real tasks—Slack drafts, video editing, bug fixing, Figma design, inbox triage, family newspaper, homework explanation, shoe shopping, video production. Scored live using computer use; includes final rankings and which agents the author actually trusts for work vs. life.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "BcA50QlT9bg",
+            "url": "https://youtu.be/BcA50QlT9bg",
+            "title": "Robotics Is in Its 1973 Era | Evan Beard",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Standard Bots CEO on end-to-end learning enabling untrained workers to program industrial robots via vision models; positioning as 1973-computer inflection; claims on manufacturing cost reduction and supply chain reshoring.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-28T19:00:31.695541+00:00",
+        "tg_message_ids": [
+          291
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "v5aorK_ZJ7w",
+            "url": "https://youtu.be/v5aorK_ZJ7w",
+            "title": "Inside Early Anthropic: \"We're Not Here To Get Rich\"",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Early Anthropic employee (Ivan Vendrov, joined Oct 2022 at 40-person stage) describes internal culture friction — mission-driven hiring (equity pledge requests), debates over AI x-risk vs. tech interest, pressure to build AGI safely vs. deploy beneficially; quit after 8 months pre-cliff when company was valued at $4B.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-28T23:00:31.318175+00:00",
+        "tg_message_ids": [
+          292
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "kxCrhwHvA_4",
+            "url": "https://youtu.be/kxCrhwHvA_4",
+            "title": "Google Genie 4 + Gemini Is Insane: Let’s Build 5 AI Worlds Live",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Live demos of Google Genie 4 (world model AI) generating interactive 3D environments from text prompts; covers how world models work as a technical category and Peter Yang's assessment of gaps vs. film/gaming applications.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-10-24": {
+    "runs": [
+      {
+        "run_at": "2026-10-24T02:00:17.892659+00:00",
+        "tg_message_ids": [
+          273
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "jcHagEPk5O0",
+            "url": "https://youtu.be/jcHagEPk5O0",
+            "title": "AI Agents Will Never Replace Humans | Matt Palmer",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Multi-agent architecture, context management, security sandboxing in production; chat replacing UI for internal tools; Grok Bot deployment across sales/engineering/marketing at SpaceX.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-24T06:00:31.556313+00:00",
+        "tg_message_ids": [
+          274
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "caDHVdooOpo",
+            "url": "https://youtu.be/caDHVdooOpo",
+            "title": "System Shutdowns Are Coming in the Next Year | Joel de la Garza",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "A16z cybersecurity partner explains how AI agents and zero-cost knowledge work are expanding the attack surface, why enterprise security models need to change, and the plausibility of critical infrastructure shutdowns for patching in the next year.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-24T10:00:36.156014+00:00",
+        "tg_message_ids": [
+          275
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "5rOIS7GHD5Y",
+            "url": "https://youtu.be/5rOIS7GHD5Y",
+            "title": "How I Would Build a Personal Brand in 2027 (If I Had to Start Over)",
+            "author": "Alex Hormozi",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Hormozi walks through personal brand strategy for 2027 — positioning, content formats, audience building, monetization paths. The description is positioning/credibility theater; the actual content isn't specified.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-24T18:00:27.150095+00:00",
+        "tg_message_ids": [
+          276
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "g_1Ymd3K3qQ",
+            "url": "https://youtu.be/g_1Ymd3K3qQ",
+            "title": "AI Agents Will Proactively Build Apps for Your Life | Eugenia Kuyda",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Eugenia Kuyda on Wabi 2.0—converting text threads into proactive multiplayer agents that generate custom UIs; positioning social networks and proactive life management as the consumer AI play vs. single-player productivity tools.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-24T22:00:24.403768+00:00",
+        "tg_message_ids": [
+          277
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "sltdIrUdn0M",
+            "url": "https://youtu.be/sltdIrUdn0M",
+            "title": "AI Video Editing Has Reached Its ChatGPT Moment | Victor Riparbelli",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Synthesia CEO discusses Syren (AI video generation from prompts) and positions LLMs-as-video-editors as AI video's inflection moment; covers technical challenges, B2B focus, and one-year predictions for the space.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-10-23": {
+    "runs": [
+      {
+        "run_at": "2026-10-23T02:00:23.694633+00:00",
+        "tg_message_ids": [
+          268
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "lEcT1VvKIis",
+            "url": "https://youtu.be/lEcT1VvKIis",
+            "title": "AI Gateway Token Traffic Growing 140X Year Over Year | Aghi Marietti",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Kong CEO on AI gateway architecture as security/cost control layer — token traffic growing 140X YoY, multi-model routing, kill switches for runaway spend, enterprise adoption patterns.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-23T10:00:50.252022+00:00",
+        "tg_message_ids": [
+          269
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 4,
+            "backlog_size": 4,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "D-SVFneJ_Nk",
+            "url": "https://youtu.be/D-SVFneJ_Nk",
+            "title": "Claude Engineering Lead: \"Stop Using Claude Like It’s 2024\"",
+            "author": "Silicon Valley Girl",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Claude engineering lead (Felix Rieseberg) on moving beyond summarization tasks — how to frame goals instead of tasks, catch confident mistakes, build agents that do work you couldn't do alone, and stop being the bottleneck.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "R_TpKWq83BM",
+            "url": "https://youtu.be/R_TpKWq83BM",
+            "title": "Человек, который предсказал TikTok и соцсети — о том, что ждёт нас в эпоху ИИ",
+            "author": "Marina Mogilko",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Marina Mogilko interviews Gary Vainerchuk on AI-era opportunities, content strategy, hiring in an AI world, and wealth-building amid middle-class pressure. Topics include personal brand durability, offline channels, and entrepreneurship principles.",
+            "card_slug": "человек-который-предсказал-tiktok-и-соцсети-о-том-что-ждёт-н",
+            "card_path": "summaries/человек-который-предсказал-tiktok-и-соцсети-о-том-что-ждёт-н.md"
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "Q0pAWZiV2GU",
+            "url": "https://youtu.be/Q0pAWZiV2GU",
+            "title": "The Only 7 Books You Need to Educate Yourself Like the Top 1%",
+            "author": "Sandeep Swadia",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Meta-analysis of 7 books filtered through a 3-gate system, targeting cognitive failure modes (survivorship bias, identity-locked thinking, outcome reasoning, high-IQ rationalization).",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-23T14:00:32.044219+00:00",
+        "tg_message_ids": [
+          270
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "u83GCh5Eg8U",
+            "url": "https://youtu.be/u83GCh5Eg8U",
+            "title": "Traditional Aerospace Supply Chains Are Cooked | Blake Scholl",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Blake Scholl discusses Boom Supersonic's pivot to 42-megawatt power generation turbines for AI data centers, vertical integration bypassing aerospace supply chains, and plans for an all-digital single-crystal turbine blade foundry.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "dNWkwrqAkcM",
+            "url": "https://youtu.be/dNWkwrqAkcM",
+            "title": "The Marketing GENIUS: How To Build A Brand That Sells In The New Era Of AI (3 Laws Of Marketing)",
+            "author": "The Calum Johnson Show",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Seth Godin on brand-building fundamentals in the AI era — timestamps cover idea validation, customer trust, referrals, and retention, but no specifics on how AI changes these mechanics.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-23T18:00:27.909452+00:00",
+        "tg_message_ids": [
+          271
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "v12aSIZIXUs",
+            "url": "https://youtu.be/v12aSIZIXUs",
+            "title": "This Is How You Should Actually Make Launch Videos",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Founder of Hey Clicky and Buildspace shares a playbook for treating demos as launches: scripting videos to sound unscripted, the \"did my eyes stop\" test for attention, why 20k YouTube views can outconvert 3M Twitter views, and choosing channels by conversion not vanity metrics.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-10-23T22:00:21.899881+00:00",
+        "tg_message_ids": [
+          272
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "lghSjBl9yGM",
+            "url": "https://youtu.be/lghSjBl9yGM",
+            "title": "How to Tell Stories Better Than 99% of People",
+            "author": "Shannon Jenkins",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Video breaking down Ted Lasso scenes to extract storytelling techniques (curiosity, tension, pacing, specificity) and introduces the CART framework (Context, Action, Result, Takeaway) for business storytelling.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
   }
 }
