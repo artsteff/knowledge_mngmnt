@@ -1,0 +1,40 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-11-30T00:00:41.946304+00:00",
+      "tg_message_ids": [
+        400
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:DPDk-sxFV7o",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs",
+            "metadata-missing:UTbos4lQEUY"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "3WLNCrLebcE",
+          "url": "https://youtu.be/3WLNCrLebcE",
+          "title": "AI Data Centers Will Pay $171B to Fix the US Grid | IFP",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Senate passes bipartisan permitting reform cutting transmission timelines from 10+ years to a few years; AI data centers will fund up to $171B in grid upgrades to accelerate buildout. Covers infrastructure bottlenecks, policy mechanics, and financial incentives reshaping DC deployment.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
