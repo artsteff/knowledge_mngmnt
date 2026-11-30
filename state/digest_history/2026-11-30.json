@@ -35,6 +35,64 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-11-30T16:01:13.122454+00:00",
+      "tg_message_ids": [
+        401
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": [
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:DPDk-sxFV7o",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs",
+            "metadata-missing:UTbos4lQEUY"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "B73FE9Pypt0",
+          "url": "https://youtu.be/B73FE9Pypt0",
+          "title": "How To Build The Future: Supabase",
+          "author": "Y Combinator",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Supabase co-founders detail three waves of AI adoption (embeddings → vibe coding tools → agents building directly) and how 70% of their new databases are now created by AI agents; covers platform partnership mechanics (why Lovable/Bolt chose them), usage pattern shifts from agent behavior, and operating through scaling.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "7DID1W1d7Pc",
+          "url": "https://youtu.be/7DID1W1d7Pc",
+          "title": "5 AI video workflows I actually use",
+          "author": "How I AI",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Five concrete AI video workflows with tool stacks: Gemini 4 Neon for cutting long recordings into shorts, Claude Opus 5.5 + Suno + HyperFrames for changelog-to-music-video, blog-to-animated-podcast pipeline with ElevenLabs voice clones and Fable, plus custom beauty filters and phonics videos.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "Bx2A68xF-FY",
+          "url": "https://youtu.be/Bx2A68xF-FY",
+          "title": "Sam Bankman-Fried Put His P(doom) at 25% | Eli Goldfine",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Eli Goldfine discusses his interview with Sam Bankman-Fried, covering SBF's 25% p(doom) estimate, connections between effective altruism/Anthropic/FTX, and prediction market mechanics—why Kalshi and Polymarket missed recent AI math progress, how LLMs trade in prediction markets, and regulatory risk from a 2028 CFTC crackdown.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
