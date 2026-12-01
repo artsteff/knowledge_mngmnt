@@ -93,6 +93,55 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-01T16:01:10.756077+00:00",
+      "tg_message_ids": [
+        404
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "y7vwToagq2c",
+          "url": "https://youtu.be/y7vwToagq2c",
+          "title": "AI Tools You Will Use in 6 Months Don’t Exist Yet | Anjan Kundavaram",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Fivetran/dbt Labs CPO discusses why enterprises fail to extract ROI from AI agent investments (millions spent, no results) — covers data foundations, semantic layers, context layers, daily evals, continuous background agents, and \"software factories\" as the missing infrastructure.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "73RyRgFapLc",
+          "url": "https://youtu.be/73RyRgFapLc",
+          "title": "The Web Is Splitting Into Human and Agent Indexes | Exa",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "AI agents now dominate search query volume over humans; Exa is building a Google-scale index by 2028 using semantic retrieval and direct merchant partnerships; AEO (agent engine optimization) replaces traditional SEO; discussion of how products become discoverable to agents and quality filtering against AI slop.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
