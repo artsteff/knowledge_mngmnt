@@ -1,0 +1,62 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-01T00:00:55.471637+00:00",
+      "tg_message_ids": [
+        402
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": [
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "ByrpGU5_6Qc",
+          "url": "https://youtu.be/ByrpGU5_6Qc",
+          "title": "Effect Maker Tutorial: Gaming 102 with ‪@cloves_ar",
+          "author": "YouTube Creators",
+          "source_type": "video",
+          "score": 2,
+          "hook": "YouTube's Effect Maker tutorial demonstrating a specific AR effect (\"Ice Cream Party\") built by creator @cloves_ar; part of YouTube's gaming effects tutorial series.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "QZCmYQAquXY",
+          "url": "https://youtu.be/QZCmYQAquXY",
+          "title": "Full Tutorial: Build Your Own Claude Apps in 16 Minutes (6 Real Examples)",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Step-by-step walkthrough of building 6 desktop apps with Claude Artifacts (recipe app, pinball, Minesweeper, aquarium, pressure wash utility, kart racer); covers design, spec, build, iterate, install workflow.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "L8O9BvZ01FE",
+          "url": "https://youtu.be/L8O9BvZ01FE",
+          "title": "Tidal’s New AI Ban Splits Streaming Into Purists vs. Remixers",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "MTS episode mixing three segments: Danger Testing's founder on turning software into interactive experiences via viral stunts; Tidal's ban on wholly AI-generated music as a cultural signal; and author Lauren Napier on how MySpace flattened punk subculture into aesthetics.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
