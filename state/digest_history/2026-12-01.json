@@ -142,6 +142,55 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-01T20:01:10.546137+00:00",
+      "tg_message_ids": [
+        405
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "RUJtdi8k5ZI",
+          "url": "https://youtu.be/RUJtdi8k5ZI",
+          "title": "Human Code Review Is Now a Liability | Daniel Spangenberg",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Linro CEO argues human code review is now a liability when AI agents generate most code changes; contrasts prompt-based guardrails with deterministic harnesses for cloud security.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "gBhG8T0xvBg",
+          "url": "https://youtu.be/gBhG8T0xvBg",
+          "title": "Healthcare Will Be the Safest Job for 10 Years | Ernie Tedeschi",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Stripe's Chief Economist analyzes early Black Friday agentic commerce data (doubled week-over-week, high repeat), labor market shifts from AI/remote work (young grad employment, luxury service shortages), and US productivity trends tied to AI adoption.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
