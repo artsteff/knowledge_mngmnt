@@ -48,6 +48,44 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-02T04:00:50.216729+00:00",
+      "tg_message_ids": [
+        407
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "mjCSYMrNxn4",
+          "url": "https://youtu.be/mjCSYMrNxn4",
+          "title": "Autonomous Software Factories Go Mainstream in 1 Year | Malte Ubl",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Vercel CTO on how AI-driven deployments scaled 10x (1M → 10M daily); security as the primary bottleneck for AI-generated code; internal \"company brain\" agents; autonomous software factories hitting mainstream within a year.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
