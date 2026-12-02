@@ -184,6 +184,66 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-02T20:00:59.166534+00:00",
+      "tg_message_ids": [
+        410
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "78uR65ljtUU",
+          "url": "https://youtu.be/78uR65ljtUU",
+          "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+          "author": "Y Combinator",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Igor Babuschkin (xAI/Grok co-founder) on River AI's model: fine-tuning open weights for enterprises, demo of 1000x cost reduction vs Claude, agents coordinating small teams, continual learning from teammate feedback, open-weight models for cyber defense.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "aOkZNucRGWk",
+          "url": "https://youtu.be/aOkZNucRGWk",
+          "title": "Looping Models Will Spark an Open-Source Explosion | Ali Taha",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Ali Taha (Baseten) breaks down GLM 5.4's latent-space reasoning architecture—how recurrent depth looping cuts token usage and inference costs, with new safety/interpretability benchmarks vs GLM 5.3 showing tradeoffs between chain-of-thought monitoring and deception resistance.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "WRJOz5cay74",
+          "url": "https://youtu.be/WRJOz5cay74",
+          "title": "Over-Prompting AI Agents Is Already Obsolete | Sarah Sachs",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Notion's Head of AI explains how structured context layers reduce agent token costs by 70%, why prompt engineering is becoming obsolete as the bottleneck shifts to context and security, and enterprise AI architecture priorities for 2027.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
