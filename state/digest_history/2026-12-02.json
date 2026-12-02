@@ -1,0 +1,53 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-02T00:01:00.463373+00:00",
+      "tg_message_ids": [
+        406
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "cukB0xuKE3A",
+          "url": "https://youtu.be/cukB0xuKE3A",
+          "title": "SaaS Web Apps Are Dying as Users Move to Claude | Brian Halligan",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Brian Halligan on HubSpot's shift to AI-native architecture — reallocating 80% of engineering from web apps to agentic interfaces (Claude integration, Breeze), agent-to-agent B2B buying models, and moving from seat-based to credits-based pricing.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "GwNMdXfueis",
+          "url": "https://youtu.be/GwNMdXfueis",
+          "title": "Why Claude Output in Slack Fails in Production | Mike Shi",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Principal PM at ClickHouse on building agent-first observability: why agents prefer SQL+MCP over UIs, testing tool reliability in CI against agents, risks of hallucination in production debugging, and generative UI for custom monitoring.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
