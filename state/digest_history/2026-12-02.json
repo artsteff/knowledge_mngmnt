@@ -124,6 +124,66 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-02T16:01:10.826123+00:00",
+      "tg_message_ids": [
+        409
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "m-0nK4phRpc",
+          "url": "https://youtu.be/m-0nK4phRpc",
+          "title": "Shoppers Won’t Let AI Agents Touch Their Credit Cards | Media Studies",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Breakdown of Black Friday 2026 shopping behavior: why consumers use LLMs for discovery but resist AI autonomous checkout; Amazon's $68B ad business conflicting with AI agents (Perplexity Comet, Meta Muse); Gen Z resale market dynamics.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "RCnKcWNmYuI",
+          "url": "https://youtu.be/RCnKcWNmYuI",
+          "title": "They Made $100M Giving AI Away For Free",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Arena ($3.1B, $100M ARR) built a free-access model testing platform that labs use to benchmark unreleased models; CEO discusses hiring for low ego, the Code Arena product demo, and why agents are becoming the interface to AI — not a deep-dive on mechanics or business model.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "dqkD0moVCkU",
+          "url": "https://youtu.be/dqkD0moVCkU",
+          "title": "You Don’t Need PhD-Level AI for Most Tasks | Marc Klingen",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Langfuse CEO Marc Klingen on why production evals matter more than frontier model capability for enterprise agents, how agents currently generate both PRs and \"slop,\" and the prediction that agent scaling becomes self-driving within a year.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
