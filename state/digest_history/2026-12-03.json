@@ -68,6 +68,46 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-03T16:00:26.229381+00:00",
+      "tg_message_ids": [
+        413
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "Mz3mSofTSXg",
+          "url": "https://youtu.be/Mz3mSofTSXg",
+          "title": "AI Employees Will Replace Assistants | Artisan",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Artisan founders discuss their platform for autonomous AI agents with persistent identities (email, phone, cloud compute), multi-model routing, memory graphs, and continuous workflows. Covers what distinguishes \"AI employees\" from assistants and what work gets automated next.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "d2JlyWCrYuU",
+          "url": "https://youtu.be/d2JlyWCrYuU",
+          "title": "Why Frontier AI Labs Still Can’t Solve Writing | Hyperstition",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Hyperstition co-founders discuss JRL (a reinforcement learning method to prevent reward hacking in unverifiable domains), Judge Time Scaling for writing verification, why frontier labs struggle with writing tasks, and their Anvil 3 optimizer releasing in January.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
