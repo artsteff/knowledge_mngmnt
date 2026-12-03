@@ -39,6 +39,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-03T04:00:25.794439+00:00",
+      "tg_message_ids": [
+        412
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "vk4UU6LrCuc",
+          "url": "https://youtu.be/vk4UU6LrCuc",
+          "title": "Dario Amodei Wants to Be the Only AI Company | Mike Solana",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Mike Solana discusses permitting reform and state-level AI policy (California vs Texas), critiques Anthropic's safety framing as overconfident prediction, and argues AI safety discourse functions like a secular religion; also touches on autonomy outsourcing to chatbots.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
