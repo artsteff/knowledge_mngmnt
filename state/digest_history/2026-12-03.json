@@ -108,6 +108,44 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-03T20:00:52.798222+00:00",
+      "tg_message_ids": [
+        414
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "7wRt5WFP3lk",
+          "url": "https://youtu.be/7wRt5WFP3lk",
+          "title": "Apps Are Now as Easy to Make as T-Shirts | Robert Gallardo",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Interview with A$AP Rocky's creative director on treating software like fashion drops, using AI/\"vibe coding\" as a personal instrument, and breaking Instagram's algorithmic grid for engagement — framed around creative directorship and platform mechanics rather than product systems or career lessons.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
