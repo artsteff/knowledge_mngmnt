@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-03T00:00:54.124336+00:00",
+      "tg_message_ids": [
+        411
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "FhFA-MCcJ2A",
+          "url": "https://youtu.be/FhFA-MCcJ2A",
+          "title": "AI Agents Are Deleting Production Databases | Monica Sarbu",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Database branching as a production safety pattern for AI agents; why Postgres dominates (58% market share) in agent infrastructure; ClickHouse acquisition of Xata and implications for the data layer in AI-native systems.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "jqQ7LUmWbs4",
+          "url": "https://youtu.be/jqQ7LUmWbs4",
+          "title": "OpenAI and Cisco Built a Kill Switch for Rogue AI Agents | Splunk",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Splunk SVP discusses Cisco/OpenAI's ShiruDu security framework for AI agents, shifting from token optimization to business outcome measurement, and open standards for agent governance at enterprise scale.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
