@@ -1,0 +1,53 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-04T04:00:57.733733+00:00",
+      "tg_message_ids": [
+        415
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "99Q9RUhUkGw",
+          "url": "https://youtu.be/99Q9RUhUkGw",
+          "title": "Enterprise Teams Will Have 15 Agents per 8 Humans in 1 Year",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Asana CEO on multi-agent enterprise platforms post-Stack AI acquisition — why uncoordinated agents kill productivity without shared context, and the shift to hybrid teams with 15+ agents per 8 humans within a year.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "ov13geiu_ts",
+          "url": "https://youtu.be/ov13geiu_ts",
+          "title": "Silent Speech Will Replace Keyboards and Touchscreens | Tacit",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Tacit's silent-speech headphones use radio waves to decode mouthed words; CEO demo shows the tech and explains why AI (ChatGPT, Claude) became the killer app; raises question of input modality replacement.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
