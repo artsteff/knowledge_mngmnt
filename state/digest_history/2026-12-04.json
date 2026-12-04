@@ -48,6 +48,44 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-04T16:01:09.842568+00:00",
+      "tg_message_ids": [
+        416
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "lUhjK_qxY7A",
+          "url": "https://youtu.be/lUhjK_qxY7A",
+          "title": "Construction is Hiring Gamers",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Noah Schochet (Terra Firma CEO, ex-SpaceX Starship) on hiring competitive gamers as remote pilots for construction robot fleets, why AI can't yet operate autonomously in chaotic physical environments, and shifting labor economics when machines handle physical work.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
