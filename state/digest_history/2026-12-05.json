@@ -37,6 +37,44 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-05T12:01:02.168160+00:00",
+      "tg_message_ids": [
+        418
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "8nxt5UY2PN8",
+          "url": "https://youtu.be/8nxt5UY2PN8",
+          "title": "One-Shot AI Content Is Creating Endless Slop | Lior Albeck",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Lior Albeck (Figma Weave co-founder) on why templated/reusable creative infrastructure via APIs and MCPs beats single-shot AI generation; preview of Weave agent and how creative professionals are shifting their delivery model.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
