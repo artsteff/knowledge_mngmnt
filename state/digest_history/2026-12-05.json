@@ -1,0 +1,42 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-05T08:01:02.315401+00:00",
+      "tg_message_ids": [
+        417
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "_-PUT7VbwJ4",
+          "url": "https://youtu.be/_-PUT7VbwJ4",
+          "title": "AI Agents Will Recursively Self-Improve | Paddy Srinivasan",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "DigitalOcean CEO on rebuilding cloud infrastructure for autonomous agents—multi-agent orchestration, unified observability across clouds, feeding execution traces back into agent loops for recursive self-improvement.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
