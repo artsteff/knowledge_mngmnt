@@ -75,6 +75,46 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-05T20:00:31.520602+00:00",
+      "tg_message_ids": [
+        419
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "vBSSCpvCsdw",
+          "url": "https://youtu.be/vBSSCpvCsdw",
+          "title": "Banks Won’t Just Use Claude or ChatGPT | George Sivulka",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Hebbia CEO on why banks won't standardize on Claude/ChatGPT alone — focus on encoding institutional knowledge, purpose-built tools vs. general models, security/compliance nuance, and replacing static PowerPoints with live AI applications in finance.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "BY8_VL_Ihxc",
+          "url": "https://youtu.be/BY8_VL_Ihxc",
+          "title": "Enterprise AI Will Hit Self-Improvement in 2027 | Zach Lloyd",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Zach Lloyd (Warp CEO) on the shift from individual coding to centralized \"software factories,\" 2027 challenges in recursive self-improvement for enterprise systems, measuring ROI beyond pull requests, and how junior engineering roles change as agents scale.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
