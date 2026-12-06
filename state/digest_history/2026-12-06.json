@@ -175,6 +175,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-06T23:01:06.835361+00:00",
+      "tg_message_ids": [
+        424
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "2YymDTL48L8",
+          "url": "https://youtu.be/2YymDTL48L8",
+          "title": "AI Content Farms Are Masking Foreign Propaganda | Max Spero",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Pangram CEO discusses AI detection models for text/image/video, watermark stripping techniques, propaganda farms using autonomous bots, and predictions on how detection/slop will evolve over the next year.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "VNlMfHFqbr4",
+          "url": "https://youtu.be/VNlMfHFqbr4",
+          "title": "AI Won’t Break All Cryptography | Perry Metzger",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Perry Metzger discusses NSA post-quantum cryptography guidance, hybrid encryption as near-term defense, enterprise upgrade failures, and AI's role in finding security bugs — countering panic narratives around imminent cryptographic collapse.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
