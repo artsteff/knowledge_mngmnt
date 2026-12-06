@@ -136,6 +136,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-06T19:01:14.625248+00:00",
+      "tg_message_ids": [
+        423
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "O6HUsitqM-8",
+          "url": "https://youtu.be/O6HUsitqM-8",
+          "title": "256-Bit RSA Encryption Could Break Faster Than Expected | CMU",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Niloofar Mireshghallah (CMU/Humans and AI) discusses post-quantum RSA encryption risks, privacy implications of consumer AI agents, data handling practices at AI labs, and the viability of academic careers versus Bay Area AI industry roles.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
