@@ -48,6 +48,44 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-06T04:01:23.332674+00:00",
+      "tg_message_ids": [
+        421
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "_TP96ZSLtjQ",
+          "url": "https://youtu.be/_TP96ZSLtjQ",
+          "title": "One Dominant AI Model Would Flatten Culture | Riva Tez",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Riva Tez on SF tech's echo chamber, the risk of model homogenization across frontier labs, using multi-model platforms to triangulate research, and tech founders as Randian archetypes. Also covers a 48-hour vibe-coded website project.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
