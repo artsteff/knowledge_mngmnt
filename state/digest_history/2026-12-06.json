@@ -86,6 +86,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-06T15:01:11.872492+00:00",
+      "tg_message_ids": [
+        422
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "LD0UjRTQSEk",
+          "url": "https://youtu.be/LD0UjRTQSEk",
+          "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Founder of Spawn (10-person, $32M/yr Claude spend) demonstrates agent-swarm architecture in Slack, shipping 70k+ PRs/month directly to production without human approval, with live demos of multi-agent coordination and ROI measurement against token spend.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "mc-ZzenE9HM",
+          "url": "https://youtu.be/mc-ZzenE9HM",
+          "title": "AI Inequality Will Force a New Political System | Nico Simko",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Nico Simko (Claire CEO) on how AI-driven underwriting scaled workplace payroll lending to $100M ARR with 80 people; connects to broader claim about AI inequality forcing systemic change.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
