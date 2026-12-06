@@ -1,0 +1,468 @@
+{
+  "2026-11-01": {
+    "runs": [
+      {
+        "run_at": "2026-11-01T15:00:33.538568+00:00",
+        "tg_message_ids": [
+          303
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "KzS5Qs7vSMg",
+            "url": "https://youtu.be/KzS5Qs7vSMg",
+            "title": "86 minutes of paid-UGC alpha | Hector Serrano (Wispr Flow)",
+            "author": "Lenny's Podcast",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Paid-UGC playbook at Wispr Flow: creator roster structure (50 creators, $500–600 ads/month), compensation models (% of ad spend vs GMV), hiring for marketing at AI companies, why YouTube packaging beats production quality, why \"best marketers are allergic to AI output.\"",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "eJ2XC9-9-rU",
+            "url": "https://youtu.be/eJ2XC9-9-rU",
+            "title": "Gemini 4 Changed How Google Builds Products | Jaclyn Konzelmann",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Google Labs product director discusses how Gemini 4 changed her PM workflow, decision-making on what to build, editorial standards to prevent AI slop in products, and which Labs experiments shipped into the Gemini app.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "_wJctKYC3_E",
+            "url": "https://youtu.be/_wJctKYC3_E",
+            "title": "Retrofitting Old Factories for AI Won't Work | Adarsh Kulkarni",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Foundry Robotics founder discusses why retrofitting legacy factories fails vs building AI-orchestrated facilities from scratch; covers four-nines reliability requirement, 36-month deployment timelines, and prediction of 1M robots delivering 5B work hours in 3 years.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-01T19:00:30.668725+00:00",
+        "tg_message_ids": [
+          304
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "6_Tqr2amEbc",
+            "url": "https://youtu.be/6_Tqr2amEbc",
+            "title": "OpenAI and Anthropic Will Pull Away From Rivals | Stephen Grugett and Alex Masmej",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "MNX founders discuss building a financial exchange for AI valuation futures and compute commodities; covers market mechanics of AI company differentiation, fast-takeoff risk pricing, and decentralized infrastructure security.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "FZIDGYngepU",
+            "url": "https://youtu.be/FZIDGYngepU",
+            "title": "Why NVIDIA Hardware Struggles on Large Model Decode | Jason Goodison",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Cerebras-backed General Compute raised $100M Series A to build inference cloud on custom silicon; covers why GPU decode bottlenecks matter, open-source model inference economics, and real-time agent requirements.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-04": {
+    "runs": [
+      {
+        "run_at": "2026-11-04T15:00:49.704803+00:00",
+        "tg_message_ids": [
+          311
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "YJjXjKJhUnI",
+            "url": "https://youtu.be/YJjXjKJhUnI",
+            "title": "AI Cannot Reliably Run a Company for Six Months | Richard Ngo",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Richard Ngo (ex-OpenAI governance, DeepMike safety) argues recursive self-improvement timelines are overhyped, explains why AI capabilities remain jagged, and diagnoses alignment field as bottlenecked by conceptual confusion and political groupthink rather than raw capability gaps.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-04T19:00:42.107268+00:00",
+        "tg_message_ids": [
+          312
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 4,
+            "backlog_size": 4,
+            "posting": 4,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "u-8KpXcPYCw",
+            "url": "https://youtu.be/u-8KpXcPYCw",
+            "title": "10 Habits PhDs Must Unlearn To Build a Startup | Startup School",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 2,
+            "hook": "YC partner and PhD-turned-founder Francois Chaubard breaks down 10 mindset shifts from academic research to startup building — covering the difference between interesting vs. important ideas, working without external structure, first-mover disadvantages, and why delegation of hard problems fails.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "sHHYVvG_C4Q",
+            "url": "https://youtu.be/sHHYVvG_C4Q",
+            "title": "Wharton’s Top AI Professor: Stop Starting Software Companies — The Real AI Money Is Here",
+            "author": "Silicon Valley Girl",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Ethan Mollick (Wharton AI Labs) on managing AI agents without cognitive surrender — when to hand off vs. keep doing yourself, why experts get more from AI than juniors, workflow for agent use, and the risk of over-trusting agent output.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "xE3ZtaomcxI",
+            "url": "https://youtu.be/xE3ZtaomcxI",
+            "title": "Why AI Research Won't Hit Fast Takeoff | Charlie O'Neill",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Charlie O'Neill (Baseten) argues recursive self-improvement and fast takeoff timelines are overstated due to compute constraints and RL bottlenecks; discusses why automating ML research hits diminishing returns; covers Baseten's new inference and agent platform.",
+            "card_slug": null
+          },
+          "4": {
+            "adapter": "youtube",
+            "source_id": "loAcPmvISSU",
+            "url": "https://youtu.be/loAcPmvISSU",
+            "title": "Why the Cultural Monoculture Is Officially Over | Ruby Thelot",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Analysis of cultural fragmentation using 11 years of Wikipedia traffic data, Billboard streaming patterns, and niche market growth (adult toys) to argue monoculture has fractured into algorithmic curation and platform-driven subcultures.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-05": {
+    "runs": [
+      {
+        "run_at": "2026-11-05T03:00:17.683238+00:00",
+        "tg_message_ids": [
+          313
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "rVMy8MSBKZo",
+            "url": "https://youtu.be/rVMy8MSBKZo",
+            "title": "AI Models Will Learn at Test Time by Next Year | Rohan Anil",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Rohan Anil (ex-Anthropic, Core Automation) on decentralized GPU training via compute islands, butterfly mixing for async noise, and test-time learning as the next scaling frontier — 2027 timeline for continuous model learning.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-02": {
+    "runs": [
+      {
+        "run_at": "2026-11-02T15:00:35.698718+00:00",
+        "tg_message_ids": [
+          305
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "ztt8irafLMQ",
+            "url": "https://youtu.be/ztt8irafLMQ",
+            "title": "Inside Figma’s PM OS: skills, agents, and Auto XP",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Figma's PM OS — a shared repo of 31 Claude skills used by 60–70 PMs; walkthroughs of AutoXP (automated growth experiment loop), bug-bashing agent, real-time writing assistant (Jev), and how the repo stays in sync across the org.",
+            "card_slug": "inside-figmas-pm-os-skills-agents-and-auto-xp",
+            "card_path": "summaries/inside-figmas-pm-os-skills-agents-and-auto-xp.md"
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "3q7oWsIEG7Y",
+            "url": "https://youtu.be/3q7oWsIEG7Y",
+            "title": "AI Agents Will Run Global E-Commerce in 2 Years | Antonio GM",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Antonio García Martínez on tokenized stocks, on-chain infrastructure for global equity access, and agent-to-agent e-commerce as a financial substrate — claims agents will outpace human retail in 2 years.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-02T19:00:39.894874+00:00",
+        "tg_message_ids": [
+          306
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "NVzgt2AEvDg",
+            "url": "https://youtu.be/NVzgt2AEvDg",
+            "title": "The $1B Company Fixing AI’s Software Bottleneck",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 2,
+            "hook": "YC video on Blacksmith (CI/testing infrastructure startup, $1B Series C) — how they scaled to 30 people, cut CI wait times minutes→seconds using gaming-grade CPUs, and positioned testing as the bottleneck as AI coding tools accelerate code generation.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-03": {
+    "runs": [
+      {
+        "run_at": "2026-11-03T03:01:27.193193+00:00",
+        "tg_message_ids": [],
+        "tg_post_ok": false,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "qSi0lsq_2VM",
+            "url": "https://youtu.be/qSi0lsq_2VM",
+            "title": "AI Makes 25% of Workers Less Productive | Russ Fradin",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Larridin CEO Russ Fradin presents enterprise AI research showing AI productivity gains concentrate on top performers while bottom 25% see reduced output; breaks down why agent adoption remains <5%, how companies must audit workflows to justify AI spend, and when labor displacement actually hits.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-03T07:00:23.936846+00:00",
+        "tg_message_ids": [
+          307
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 0,
+            "scored_to_backlog": 0,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "qSi0lsq_2VM",
+            "url": "https://youtu.be/qSi0lsq_2VM",
+            "title": "AI Makes 25% of Workers Less Productive | Russ Fradin",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Larridin CEO Russ Fradin presents enterprise AI research showing AI productivity gains concentrate on top performers while bottom 25% see reduced output; breaks down why agent adoption remains <5%, how companies must audit workflows to justify AI spend, and when labor displacement actually hits.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-03T15:01:10.572632+00:00",
+        "tg_message_ids": [
+          308
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "j2GQ72QUP3I",
+            "url": "https://youtu.be/j2GQ72QUP3I",
+            "title": "Autonomous Software Factories Arrive by 2031 | Luke Alvoeiro",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Luke Alvoeiro presents Droid 1.0, a programmatic tool-calling engine that reduces context bloat in agent chains; covers Terminal Bench 4 results (8% lead over Claude Code), safeguards for multi-step script generation, and a 5-year outlook on autonomous software factories.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "F-356TczoQU",
+            "url": "https://youtu.be/F-356TczoQU",
+            "title": "This New Grok Bot Feature Just Saved Me $500 a Year (Seriously)",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Peter Yang demonstrates Grok's voice-calling feature negotiating a real Comcast bill reduction ($84→$45/month), covers 5 use cases for delegating calls, setup walkthrough, and compares Grok vs Muse for AI phone calls.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-03T19:00:38.263561+00:00",
+        "tg_message_ids": [
+          309
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "UoIml3ppg08",
+            "url": "https://youtu.be/UoIml3ppg08",
+            "title": "Emily D. Baker on the power of Live Streaming & Memberships",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 2,
+            "hook": "YouTube product manager and creator liaison discuss live streaming mechanics, membership monetization, member perks (ad-free viewing, chat slowmode bypass), new features (Watch With reactions, Go Live matchmaking), and mobile @ mentions. Practical advice on starting live streams and building real-time community.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "xNKXt3Hb8Tk",
+            "url": "https://youtu.be/xNKXt3Hb8Tk",
+            "title": "Robots Will Proliferate Daily Life in 5 Years | Josh Gruenstein",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Tutor Intelligence CEO on $75M Series B for warehouse robotics, foundation models (GPT-4o) enabling physical automation, and why 90% of US warehouses still lack robots. Discusses CAISI/Sunny robots, real-world data flywheel, and deflation of physical goods through low-cost robotic labor.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-03T23:00:22.555689+00:00",
+        "tg_message_ids": [
+          310
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "_glLU4ceFAo",
+            "url": "https://youtu.be/_glLU4ceFAo",
+            "title": "Social Media Will Sever Chat From Content",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Social platforms are shifting away from personal chat toward AI-generated vertical video and long-form content; traditional home gatherings are being replaced by commercial IRL spaces (run clubs, supper clubs) as a destination for social time.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  }
+}
