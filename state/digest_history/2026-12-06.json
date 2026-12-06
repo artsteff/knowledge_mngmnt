@@ -1,0 +1,53 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-06T00:00:52.853424+00:00",
+      "tg_message_ids": [
+        420
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "unseq6t5DfU",
+          "url": "https://youtu.be/unseq6t5DfU",
+          "title": "Cyber Defenders Have 6 Months to Catch Up | Dan Kelly",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Dan Kelly (Method co-founder) argues that frontier AI models have commoditized cyber offense, creating a structural asymmetry; he claims companies have 6–9 months to build internal, sovereign AI-driven defense systems before the gap becomes irreversible. The video covers how offense scaled, why outsourced security now fails, what CISOs think about AI defense, and why model alignment alone won't solve the problem.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "vpQCMXgHGhc",
+          "url": "https://youtu.be/vpQCMXgHGhc",
+          "title": "Why OpenAI and Anthropic Can’t Own Wall Street | Gabe Stengel",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Gabe Stengel (Rogo CEO) on why OpenAI/Anthropic won't dominate fintech — covers security/compliance/infrastructure barriers to deploying AI agents on Wall Street, impact on junior banking roles, and how smaller firms vs legacy banks approach the problem differently.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
