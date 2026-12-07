@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-07T15:00:32.261511+00:00",
+      "tg_message_ids": [
+        425
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "Uk2K5ByZxAA",
+          "url": "https://youtu.be/Uk2K5ByZxAA",
+          "title": "Open Weight AI Models Are Taking Over Enterprise | Alex Francoeur",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Alex Francoeur (ClickHouse) discusses how AI agents query databases via MCPs, why open-weight models are winning enterprise adoption, and ClickHouse's S3 Iceberg integrations for agent swarms hitting data lakes.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "Bg-lonhuqQ8",
+          "url": "https://youtu.be/Bg-lonhuqQ8",
+          "title": "We built an AI basketball coach with Claude Code",
+          "author": "How I AI",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Founders of Hoopsalytics show how they encoded coaching expertise into Claude prompts to transform game stats into scouting reports, lineup recommendations, and shooting evaluations; includes Claude Code integration with legacy PHP/MySQL stack and model selection via OpenRouter.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
