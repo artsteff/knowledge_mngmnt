@@ -39,6 +39,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-07T19:01:14.618950+00:00",
+      "tg_message_ids": [
+        426
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "JPt21ArQ8Ec",
+          "url": "https://youtu.be/JPt21ArQ8Ec",
+          "title": "Robotics Hype vs. Reality | YC Paper Club",
+          "author": "Y Combinator",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Four speakers from academia and industry discuss what's different in the current robotics wave vs. the failed companies of a decade ago; covers online exploration for robot agents, a year of lessons from LLM control of robots, frontier models for dexterous manipulation in deployment, and sim-to-real transfer from humanoid soccer.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "qUPQXLLbTfc",
+          "url": "https://youtu.be/qUPQXLLbTfc",
+          "title": "Software Engineering Is Collapsing Into Agents | Christine Yen",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Honeycomb CEO on agentic workflows transforming engineering; focus on turning implicit human intuition into explicit guardrails, agent swarms in development, and new \"goal agents\" for automating system improvements between incidents.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
