@@ -1,0 +1,54 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-08T03:01:10.855280+00:00",
+      "tg_message_ids": [
+        427
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "ehfnj9EqsPc",
+          "url": "https://youtu.be/ehfnj9EqsPc",
+          "title": "Encryption Could Break Sooner Than We Think | Snowflake CEO",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Snowflake CEO on enterprise data layer defensibility in AI era, agentic workflows at scale (Chipotle, Kraft Heinz ROI measurement), post-quantum encryption preparation.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "2vRecYqASwY",
+          "url": "https://youtu.be/2vRecYqASwY",
+          "title": "Steer Recursive Self-Improvement, Don’t Pause AI | Reid Hoffman",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Reid Hoffman on AI safety governance, recursive self-improvement steering, open-weight model risks in 2027, job displacement via \"AI New Deal,\" and AI-accelerated drug discovery — no transcript yet, so specifics unknown.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
