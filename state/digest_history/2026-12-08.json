@@ -49,6 +49,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-08T15:00:31.059414+00:00",
+      "tg_message_ids": [
+        428
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "6vQCGPSy8eM",
+          "url": "https://youtu.be/6vQCGPSy8eM",
+          "title": "Why No Single Frontier Model Can Win Every Task | Legora",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Legora CTO explains dynamic model routing across Claude Opus, Neon, and Haiku to achieve Pareto efficiency; covers how the legal AI company scaled to $100M revenue in 18 months and why lawyers adopt AI faster than most professions.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
