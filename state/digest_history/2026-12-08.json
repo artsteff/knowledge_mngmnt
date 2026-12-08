@@ -78,6 +78,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-08T19:01:24.378659+00:00",
+      "tg_message_ids": [
+        429
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "9Css20WzYq0",
+          "url": "https://youtu.be/9Css20WzYq0",
+          "title": "Why the AI Era Will Look Like the Avant-Garde | Anna Gat",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Anna Gat (Interintellect founder) discusses why AI-generated sterile writing will trigger human cultural response, how to build cultural institutions without gatekeeping, and the role of taste, critics, and real-time conversation in the AI era.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
