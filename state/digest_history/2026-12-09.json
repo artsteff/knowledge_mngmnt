@@ -147,6 +147,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-09T23:01:09.918910+00:00",
+      "tg_message_ids": [
+        434
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "gr3IisyT_mg",
+          "url": "https://youtu.be/gr3IisyT_mg",
+          "title": "Claude Explore Is Here! 3 Apps You Can Build in 20 Minutes",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Tutorial on Claude's new Explore artifact gallery and Ultra Profile feature; walks through building three interactive artifacts (dynamic slides, 3D card, year-in-review tool) and showcases 10 community examples with takeaways on what makes artifacts discoverable and usable.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
