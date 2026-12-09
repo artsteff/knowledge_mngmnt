@@ -67,6 +67,46 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-09T15:00:35.972879+00:00",
+      "tg_message_ids": [
+        432
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "keqwPfcIDgU",
+          "url": "https://youtu.be/keqwPfcIDgU",
+          "title": "This startup hit 90% Claude adoption. Here’s what it really cost.",
+          "author": "How I AI",
+          "source_type": "video",
+          "score": 1,
+          "hook": "CTO of Metaview walks through building an analytics warehouse with Claude Code + MCP for plain-English queries into live company data; demos adoption tracking (88%), internal Slack coding agent (Rook: 3,500 sessions, 1,600 PRs), and what the October/November adoption jump revealed about agent cost optimization in 2027.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "2TPeSyaVC3o",
+          "url": "https://youtu.be/2TPeSyaVC3o",
+          "title": "Why AI Math Breakthroughs Haven’t Hit Theoretical Physics | Factory",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Matan Grinberg (Factory CEO) on autonomous coding agents in enterprise, shifting bottlenecks from code generation to integration/deployment, post-quantum crypto migration risks by 2027, and AI math breakthroughs' implications for physics.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
