@@ -38,6 +38,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-09T07:00:24.589816+00:00",
+      "tg_message_ids": [
+        431
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "BeMRrdihaCc",
+          "url": "https://youtu.be/BeMRrdihaCc",
+          "title": "AI Agents Will Write 95% of Code in 2027 | Dev Ittycheria",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "MongoDB CEO on enterprise AI shifting from code generation to agentic workflows, Firebolt acquisition strategy, and 2027 predictions including \"95% of code written by AI agents\" — no specifics on mechanisms, workflows, or what \"agentic\" means in practice here.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
