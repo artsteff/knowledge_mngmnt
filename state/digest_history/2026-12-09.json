@@ -107,6 +107,46 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-09T19:00:39.061356+00:00",
+      "tg_message_ids": [
+        433
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "ReLMHmQhmg8",
+          "url": "https://youtu.be/ReLMHmQhmg8",
+          "title": "Asking Frontier Labs to Slow Down on Quantum Won’t Work | Kong",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Kong's Chris Tam discusses enterprise AI adoption post-AWS re:Invent 2026, covering token scale (1 quadrillion daily), cost-driven dominance of Chinese open-weight models in enterprises, geopolitical pressure toward US alternatives like AWS Ergo, and enterprise red-teaming for post-quantum cryptographic vulnerabilities.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "3PpRAzteK7g",
+          "url": "https://youtu.be/3PpRAzteK7g",
+          "title": "Why Black Screens Are Ruining Our Living Rooms | Daniel Fogg",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Inanimate CEO Daniel Fogg discusses designing physical AI agents for shared spaces (family rooms, work areas) rather than screens or wearables; walks through five hardware devices (Tempo, Candle, Pioneer, Session, Oracle) and how gesture + voice reprogramming embeds agents into everyday rituals.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
