@@ -39,6 +39,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-10T23:01:15.396670+00:00",
+      "tg_message_ids": [
+        436
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "WoNg4vJzUHM",
+          "url": "https://youtu.be/WoNg4vJzUHM",
+          "title": "Anthropic Grew 8x and Still Lost Market Share | Harpreet Arora",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Vercel's 2026 AI Gateway report shows agentic workflows now drive 90% of token traffic; Anthropic grew spend 8x but lost overall market share; open-weight adoption plateaued post-September while enterprises continue paying for frontier models; 2027 predictions include capability step-change for open-weight, Groq resurgence, and cybersecurity push.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "TlOvBAWGz5A",
+          "url": "https://youtu.be/TlOvBAWGz5A",
+          "title": "Why AI Coding Agents Break on Enterprise Code | Neeraj Deshmukh",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Neeraj Deshmukh (Blitzy) describes how multi-model routing and semantic/syntactic/business-logic mapping enables autonomous code generation on enterprise codebases, integrated with CI/CD validation.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
