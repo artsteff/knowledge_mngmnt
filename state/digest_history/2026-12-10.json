@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-10T19:00:40.369560+00:00",
+      "tg_message_ids": [
+        435
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "cqkALpZLJeg",
+          "url": "https://youtu.be/cqkALpZLJeg",
+          "title": "What Quitting Big AI Looks Like | Ethan Leonard",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Ethan Leonard, CEO of EcoGPT, discusses why users are leaving major AI labs for privacy-focused alternatives, how his 7-month-old company reached 6M users through tree-planting incentives and creative tools, and the case for open-source models over frontier AI.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "-mfB-VV5t8Q",
+          "url": "https://youtu.be/-mfB-VV5t8Q",
+          "title": "Why Demis Hassabis Left Google DeepMind | Sebastian Mallaby",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Mallaby discusses Hassabis's departure from Google DeepMind, compares leadership styles across Hassabis/Amodei/Altman/Musk, traces Yudkowsky's funding influence on DeepMind and Anthropic, and previews his forthcoming Anthropic biography.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
