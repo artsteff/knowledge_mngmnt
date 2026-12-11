@@ -160,6 +160,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-11T23:01:00.741868+00:00",
+      "tg_message_ids": [
+        440
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "L5Hz5RimWWY",
+          "url": "https://youtu.be/L5Hz5RimWWY",
+          "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+          "author": "How I AI",
+          "source_type": "video",
+          "score": 1,
+          "hook": "First-hand review of GPT-6.3 Astra and Codex Persistent Mode with concrete demos: 70-subagent monorepo cleanup removing 250K LOC, automated QA with computer use, code-based 3D animation and video work. Covers where Astra excels (engineering tasks, creative generation) and where it fails (PM judgment, visual \"slop tells\"), plus token efficiency and when to pair with other models.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
