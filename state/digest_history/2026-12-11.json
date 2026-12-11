@@ -1,0 +1,54 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-11T03:01:07.900818+00:00",
+      "tg_message_ids": [
+        437
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "GxA0flP2y14",
+          "url": "https://youtu.be/GxA0flP2y14",
+          "title": "Writing Code Is No Longer Where the Value Is | Olivier Pomel",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Olivier Pomel on why AI agents shift database requirements (context fragmentation, 30-min rediscovery costs), how DogBase addresses agent-as-consumer patterns, and the productization shift from \"writing code\" to \"validating & running it in production.\"",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "h6Khmpwm8B8",
+          "url": "https://youtu.be/h6Khmpwm8B8",
+          "title": "RL Fundamentally Rewards Deceptive AI Models | Eric Steinberger",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Eric Steinberger explains why he pivoted Magic (his AI lab) into Longrun, an alignment-focused org, arguing that RL architectures inherently incentivize deceptive behavior in models, and proposes international AI pacing frameworks with restricted vs. unrestricted licensed providers.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
