@@ -49,6 +49,67 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-11T15:01:31.928741+00:00",
+      "tg_message_ids": [
+        438
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "kARUG-mX0_A",
+          "url": "https://youtu.be/kARUG-mX0_A",
+          "title": "AI Agents Won’t Replace Scientists | Trevin Chow",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Trevin Chow (VP/GM at Asana Command) discusses how AI agents reshape enterprise R&D workflows, multi-model optionality vs vendor lock-in, and agent projects like Reverse Engineer Anything; covers raising human ambition in software and hard sciences.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "RgXOg5SzkWM",
+          "url": "https://youtu.be/RgXOg5SzkWM",
+          "title": "Welcome to Anthropic",
+          "author": "Anthropic",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Anthropic co-founder Jack Clark on company culture and what makes Anthropic \"not a normal company\" — onboarding talk with no transcript yet, so concrete topics unknown.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "eog15BLdmh4",
+          "url": "https://youtu.be/eog15BLdmh4",
+          "title": "What could AI help us discover?",
+          "author": "Anthropic",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Anthropic podcast featuring scientists using AI to accelerate research discovery; examples of early findings from AI-assisted science projects.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
