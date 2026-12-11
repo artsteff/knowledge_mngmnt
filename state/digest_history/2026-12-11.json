@@ -110,6 +110,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-11T19:01:19.164016+00:00",
+      "tg_message_ids": [
+        439
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "x8SiNtOEunc",
+          "url": "https://youtu.be/x8SiNtOEunc",
+          "title": "GIFs in Comments, Ask Studio & Insights Updates, Levels in Live Streams & more | Creator Roundup",
+          "author": "YouTube Creators",
+          "source_type": "video",
+          "score": 1,
+          "hook": "YouTube platform updates across creator tools: GIFs in comments, Ask Studio improvements, multi-track editing and camera/teleprompter in YouTube Create, Levels feature in live streams, Insights & Research expansions, Channel Memberships price recommendations, and co-views added to public view counts.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "znPgj1tPjzI",
+          "url": "https://youtu.be/znPgj1tPjzI",
+          "title": "The Fight for Open Superintelligence",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Vincent Weisser (Prime Intellect CEO) on decentralized superintelligence, AI agent societies, and open-source models as a counterweight to centralized labs — positioning and philosophy rather than technical depth or product mechanics.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
