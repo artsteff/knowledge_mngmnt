@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-12T03:00:30.905700+00:00",
+      "tg_message_ids": [
+        441
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "mJ5YrDw7u9s",
+          "url": "https://youtu.be/mJ5YrDw7u9s",
+          "title": "Why Frontier AI Labs Still Fail at Design | Cameron Adams",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Cameron Adams (Canva co-founder, CPO) discusses Cora, Canva's AI design agent, and proprietary foundation models (Craft, Brush) built on 60B designs; covers why frontier models fail at design, iterative creativity patterns, interface design beyond chat, and scaling from single assets to multi-channel campaigns.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "twY9sgqW4nw",
+          "url": "https://youtu.be/twY9sgqW4nw",
+          "title": "Robotics Will Re-Industrialize the West | Black Forest Labs",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Black Forest Labs acquired robotics startup Mimic; discussion of why video models (Flux 3) enable fine-grained manipulation better than LLMs, and factory deployment plans with Audi/BMW in 2027.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
