@@ -89,6 +89,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-12T19:01:25.059748+00:00",
+      "tg_message_ids": [
+        443
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "RU_EUl6aZEg",
+          "url": "https://youtu.be/RU_EUl6aZEg",
+          "title": "I Tested GPT-6.3 Astra vs Gemini 4 Neon (Full Breakdown Across 5 Use Cases)",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Head-to-head comparison of GPT-6.3 Astra vs Gemini 4 Neon across 5 concrete use cases (3D modeling, video analysis, website design, writing, personality/pushback); shows prompts and outputs for each.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "Zm5O77b9VbY",
+          "url": "https://youtu.be/Zm5O77b9VbY",
+          "title": "Why Frontier Labs Want Open-Weight AI Banned | Illia Polosukhin",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Illia Polosukhin argues the TRACE Act's KYC mandate for open-weight models is unenforceable and benefits centralized labs; contrasts Amodei's centralized superintelligence thesis with Buterin's decentralized vision; discusses NEAR's approach to decentralized AI compute and AI threats to cryptography.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
