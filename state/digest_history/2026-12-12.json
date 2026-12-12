@@ -39,6 +39,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-12T15:01:17.170852+00:00",
+      "tg_message_ids": [
+        442
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "Pzsa0rQe140",
+          "url": "https://youtu.be/Pzsa0rQe140",
+          "title": "Why Single Frontier Models Will Lose to Networks | Andrew Trask",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Andrew Trask on routed multi-agent ensembles vs monolithic models — cost, accuracy, safety tradeoffs; Screaming Face leaderboard; Platonic Representation Hypothesis implications for copyright and federated systems.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "AVxsCYtUeC4",
+          "url": "https://youtu.be/AVxsCYtUeC4",
+          "title": "Studios Are Faking Their Own TikTok Fan Edits | Zehra Naqvi",
+          "author": "MTS",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Zehra Naqvi (founder of Legend, a \"fandom intelligence\" platform trained on 1,000 hours of industry interviews) on how studios use algorithmic analysis of fan behavior to greenlight films, how fan edits on TikTok now drive creative decisions, and why studios are faking their own fan content to game the signal.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
