@@ -89,6 +89,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-13T19:01:18.319962+00:00",
+      "tg_message_ids": [
+        447
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "cjCYb14lsxw",
+          "url": "https://youtu.be/cjCYb14lsxw",
+          "title": "Why One-Person AI Unicorns Are a Bad Idea | Karri Saarinen",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Karri Saarinen (Linear CEO) on enterprise AI agent adoption: ROI measurement, UI design for agents, adoption bottlenecks, why solo-founder companies fail despite AI acceleration, and what remains uniquely human in software craft.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "QITRZ9xP2DU",
+          "url": "https://youtu.be/QITRZ9xP2DU",
+          "title": "Gavin Weinberg Encode AI w  Theo & Sofia",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Former Anthropic staffer explains why he left (walking away from equity), details concerns about recursive self-improvement racing without safety plans, and outlines two new California bills mandating AI safety standards and R&D pacing.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
