@@ -1,0 +1,43 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-13T03:01:02.712128+00:00",
+      "tg_message_ids": [
+        445
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "yt1PEdyz1f8",
+          "url": "https://youtu.be/yt1PEdyz1f8",
+          "title": "Po Shen Loh Mathematician w  Theo & Sofia",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Po-Shen Loh (Carnegie Mellon mathematician, former US Math Olympiad coach) on AI capability ceiling, trust networks as post-AI social infrastructure, and his model pairing high schoolers with Broadway actors to teach communication skills alongside math instruction.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
