@@ -38,6 +38,57 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-13T15:00:44.536107+00:00",
+      "tg_message_ids": [
+        446
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "i2dEwBIu6-E",
+          "url": "https://youtu.be/i2dEwBIu6-E",
+          "title": "Linear CEO on Why Software Factories Miss the Point | Karri Saarinen",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Linear's CEO argues the bottleneck in AI-assisted development is not code velocity but human judgment; discusses how to design products for both humans and agents, why issue tracking is \"dead,\" and misconceptions about software factories and \"context.\"",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "oXGu-A-obRg",
+          "url": "https://youtu.be/oXGu-A-obRg",
+          "title": "Social Media Feeds Will Soon Drown in AI Slop | Dara Ladjevardian",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Delphi CEO explains how to build verified AI agents from a person's own writing, contrasts credibility-based \"do-say ratio\" against recency-driven feeds, argues attributed human minds solve hallucination problems in generic models.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "asPA1ke_c8c",
+          "url": "https://youtu.be/asPA1ke_c8c",
+          "title": "Why AI is letting us do dumb things faster | Jeff Patton",
+          "author": "Lenny's Podcast",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Jeff Patton on what fundamentals don't change in product work despite AI hype — output vs outcome vs impact, feature factory culture, common mistakes building with AI, and why user story mapping still matters. Covers Agile history, the tension between mission and revenue, and what distinguishes strong product people.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
