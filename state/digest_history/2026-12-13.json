@@ -139,6 +139,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-13T23:01:01.293688+00:00",
+      "tg_message_ids": [
+        448
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "Qj06mfQ2vM0",
+          "url": "https://youtu.be/Qj06mfQ2vM0",
+          "title": "AI Agents Will Replace Entry-Level Sales Reps | Sam Blond",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Sam Blond (Monaco CEO, ex-CRO Brex/Zenefits) on AI agents automating sales cycles — 320 internal agents generating $5M ARR per rep, where agents replace entry-level reps vs. where humans stay, and enterprise GTM timeline.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
