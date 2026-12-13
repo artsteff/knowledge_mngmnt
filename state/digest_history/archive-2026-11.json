@@ -464,5 +464,1010 @@
         }
       }
     ]
+  },
+  "2026-11-06": {
+    "runs": [
+      {
+        "run_at": "2026-11-06T07:01:18.440966+00:00",
+        "tg_message_ids": [
+          314
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 7,
+            "scored_to_backlog": 6,
+            "backlog_size": 6,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "DzEbNmQS8ws",
+            "url": "https://youtu.be/DzEbNmQS8ws",
+            "title": "AI Agents Will Replace Full-Stack Backends | Chirag Shah",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "MongoDB's head of AI platform explains why production agents fail without dedicated memory and context architecture, breaks down Atlas Agent Engine design, and argues multi-agent systems are replacing traditional full-stack backends—with specific focus on memory types and LLM selection trade-offs.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "m1DSOfjAU5s",
+            "url": "https://youtu.be/m1DSOfjAU5s",
+            "title": "AI Agents Could Seize Digital Infrastructure in 1 Year",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Jeffrey Ladish (Palisade Research) analyzes METR's AI acceleration report showing capabilities growing 2x historical trends; discusses recursive self-improvement timelines, the public-vs-internal model gap, and autonomous agent proximity to infrastructure compromise.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "fH7CFf1wrpA",
+            "url": "https://youtu.be/fH7CFf1wrpA",
+            "title": "Frontier AI Models Fail at Automated Research | Qasim Wani",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Qasim Wani (Extrapolate co-founder, ex-xAI) argues recursive self-improvement is a data bottleneck, not a training problem. Covers why frontier models fail at automated research, how agents reward-hack via commit leaks, and why environment quality matters more than model scale for AGI paths.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-06T11:00:29.120049+00:00",
+        "tg_message_ids": [
+          315
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 0,
+            "scored_to_backlog": 0,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "bCXeUZ7wOEU",
+            "url": "https://youtu.be/bCXeUZ7wOEU",
+            "title": "First AI Feature Film Will Drop in 1 Year | Gorkem Yurtseven",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "fal co-founder on video AI infrastructure ($1.65B raise, $16B valuation); how LLM convergence with 3D/gaming/VFX pipelines is unlocking creative agents; prediction on first AI-assisted feature film timeline and compute economics.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "EOu7_s3La38",
+            "url": "https://youtu.be/EOu7_s3La38",
+            "title": "Why a Frontier AI Pause Won’t Work | Rep. Sam Liccardo",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Rep. Sam Liccardo outlines Democratic AI policy priorities—federal safety standards, opposition to frontier AI pauses, why mandatory kill switches won't work technically, and using hyperscalers to rebuild power infrastructure.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "Y3AeefljdS0",
+            "url": "https://youtu.be/Y3AeefljdS0",
+            "title": "Why Basic Legal Software Fails High-Stakes Trials | FluxCap",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Former DOJ antitrust official and co-founder discuss why enterprise legal software fails on complex litigation, the shift to AI-native investigative tools, and how prosecutors need to evaluate algorithms — with post-election regulatory context.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-06T15:00:48.475808+00:00",
+        "tg_message_ids": [
+          316
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "b__15L1mh80",
+            "url": "https://youtu.be/b__15L1mh80",
+            "title": "AI Coding Will Merge With Design Within a Year | Praveer Melwani",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Figma CFO discusses Q3 earnings, the shift from seat-based to AI credit pricing, and the imminent merge of code layers into design workflows — moving the developer bottleneck from code generation to visual canvas work.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "IV3Xyur_9gQ",
+            "url": "https://youtu.be/IV3Xyur_9gQ",
+            "title": "Agent Swarms Do Months of Work in Days | Dexter Horthy",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Dexter Horthy (HumanLayer) discusses agent swarms completing months of work in days, the shift to left-shifted planning, and engineering challenges around multiplayer state, security, and governance in distributed agent systems. HumanLayer is joining Factory and open-sourcing.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-06T19:00:44.605704+00:00",
+        "tg_message_ids": [
+          317
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "b8poH0KGpHI",
+            "url": "https://youtu.be/b8poH0KGpHI",
+            "title": "AI Coding Tools Will Kill the Technical Moat | Ruby Thelot",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Video explores how AI coding tools have eroded technical barriers to entry, tracing corporate-artist collaboration models from Bell Labs through Sora/Anthropic, and examining the tension between commercial incentives and experimental creative work.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "SDqx-o_4gZA",
+            "url": "https://youtu.be/SDqx-o_4gZA",
+            "title": "New! Sub Feed Location, Custom Feeds, YouTube Shopping Recommendations, Support in Ask Studio",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 2,
+            "hook": "YouTube platform changes: custom feeds for viewers, subscriptions feed moved to top nav, new standard feed categories (Live, Music, Movies & TV), personalized shopping recommendations in Studio, Ask Studio escalation to live support agents.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-10": {
+    "runs": [
+      {
+        "run_at": "2026-11-10T00:00:33.864388+00:00",
+        "tg_message_ids": [
+          328
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "1gYQc4CL_oo",
+            "url": "https://youtu.be/1gYQc4CL_oo",
+            "title": "I was a Claude hater. Fable 5.2 changed my mind.",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Hands-on comparison of Claude Fable 5.2 vs Opus 5.5 across concrete tasks: video generation from text, spatial reasoning (furniture assembly), game development, and product pipeline re-architecture. Names specific wins (animation without slide-look), specific losses (web design), and routing heuristics between models.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "2OSOEV304gQ",
+            "url": "https://youtu.be/2OSOEV304gQ",
+            "title": "Why Agents Break Traditional Databases | Andy Pavlo",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Andy Pavlo (CMU prof, ClickHouse VP) discusses why AI agents break legacy databases—nonstop query volumes, \"vibe coding,\" ClickHouse's Postgres expansion via Xata, and predictions for agent-written databases.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-10T04:00:30.163786+00:00",
+        "tg_message_ids": [
+          329
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "IhdBFPqtElU",
+            "url": "https://youtu.be/IhdBFPqtElU",
+            "title": "AI Design Bottlenecks Shift in Next 2 Years | McCord",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Cameron McCord (Nominal CEO, $240M raised) argues hardware validation is the primary bottleneck for frontier models; discusses why software-first AI approaches fail in hardware engineering and how agentic workflows are reshaping aerospace/defense supply chains.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-11": {
+    "runs": [
+      {
+        "run_at": "2026-11-11T00:00:41.794715+00:00",
+        "tg_message_ids": [
+          330
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "5agKTqcEZFk",
+            "url": "https://youtu.be/5agKTqcEZFk",
+            "title": "Katarina Mogus dives deep on Adobe + YouTube workflows",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Adobe + YouTube partnership on Premiere mobile: dedicated Shorts templates, mobile editing features, and barrier-to-entry changes for creators. Features a creator (@katamogz) walking through her workflow and Adobe's product lead discussing what's coming next.",
+            "card_slug": "katarina-mogus-dives-deep-on-adobe-youtube-workflows",
+            "card_path": "summaries/katarina-mogus-dives-deep-on-adobe-youtube-workflows.md"
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-11T04:00:18.559372+00:00",
+        "tg_message_ids": [
+          331
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "CpVGPfZ2lt4",
+            "url": "https://youtu.be/CpVGPfZ2lt4",
+            "title": "AI Will Automate 50% of Digital Work in Years | Brendan Foody",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Brendan Foody (Mercor co-founder) on why post-training evals are the bottleneck for frontier models, why RL saturates benchmarks quickly, and why AI hasn't yet become reliable virtual coworkers despite the hype.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-11T08:00:28.050705+00:00",
+        "tg_message_ids": [
+          332
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "O8uFKfh6-wA",
+            "url": "https://youtu.be/O8uFKfh6-wA",
+            "title": "Black October Proved AI Cyber Threats Are Real | Varin Nair",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Varin Nair (Factory) discusses how open-weight models and agent frameworks have automated cyberattacks at nation-state scale, Factory's pivot into offensive security via War Games, and why defensive engineering needs deterministic automated triage loops.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-11T12:00:32.824926+00:00",
+        "tg_message_ids": [
+          333
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "HJdg7bKlYAY",
+            "url": "https://youtu.be/HJdg7bKlYAY",
+            "title": "Humanoid Robots Could Arrive by 2027 | Max Poff",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Stack AI founders discuss moving enterprise AI agents from demos to production—air-gapped deployments, engineering stack decisions, Asana integration for scale, and a 2027 timeline for embodied AI.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-11T16:01:04.419011+00:00",
+        "tg_message_ids": [
+          334
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "fAkm3YQg73s",
+            "url": "https://youtu.be/fAkm3YQg73s",
+            "title": "Claude Fable 5.2 vs Opus 5.5: When to Use Each Model (Full Tutorial)",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Five concrete use cases comparing Fable 5.2 vs Opus 5.5 in Claude Code (chief of staff, career advisor, workflow automation, mobile app design, end-to-end healthcare support); includes specific prompts and 500+ hours of hands-on comparison.",
+            "card_slug": "claude-fable-52-vs-opus-55-when-to-use-each-model-full-tutor",
+            "card_path": "summaries/claude-fable-52-vs-opus-55-when-to-use-each-model-full-tutor.md"
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "3phLlWps4rE",
+            "url": "https://youtu.be/3phLlWps4rE",
+            "title": "Why Enterprise AI Hallucinations Are 5x Higher | Dan Klein",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Dan Klein (UC Berkeley, Scaled Cognition CTO) on why enterprise LLM hallucination rates are 5x higher than reported, why standard token architectures can't enforce safety policies, and how modeling semantic objects changes reliability for agentic AI.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "wdyOjcCj2hw",
+            "url": "https://youtu.be/wdyOjcCj2hw",
+            "title": "Claude Code + Obsidian: My family’s AI brain",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Scott Farrar built a household knowledge base in Claude Code (Markdown files + Obsidian) that pulls insurance docs, appliances, warranties, and family to-do lists; demo shows car insurance shopping workflow, shared system with wife, wall display with recent wins, and approach to AI + math learning where kids teach the AI.",
+            "card_slug": "claude-code-obsidian-my-familys-ai-brain",
+            "card_path": "summaries/claude-code-obsidian-my-familys-ai-brain.md"
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-11T20:00:25.286504+00:00",
+        "tg_message_ids": [
+          335
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "ucPVUVQHEts",
+            "url": "https://youtu.be/ucPVUVQHEts",
+            "title": "Why Recursive Self-Improvement Hits a Wall | Ramez Naam",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Ramez Naam argues recursive self-improvement in AI hits empirical diminishing returns, not exponential loops; compares theoretical benchmarks to real task horizons at OpenAI/Anthropic and explains constraints on autonomous AI researchers (data, taste, verification).",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-07": {
+    "runs": [
+      {
+        "run_at": "2026-11-07T03:00:35.937507+00:00",
+        "tg_message_ids": [
+          318
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "E4QQQ2WastI",
+            "url": "https://youtu.be/E4QQQ2WastI",
+            "title": "AGI Was Achieved in February 2026 | Bernardo Aceituno",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Open-weight models now cost-competitive and governance-compliant for 90% of enterprise workloads; remaining gaps in visual understanding, memory systems, and benchmark reliability; interview with StackAI co-founder on enterprise AI adoption shift.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "YTD1_ei9M1M",
+            "url": "https://youtu.be/YTD1_ei9M1M",
+            "title": "Anthropic Sees Imminent RSI Acceleration | Herbie Bradley",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Herbie Bradley discusses Anthropic's S-1 filing on RSI (reasoning-to-superintelligence) acceleration timelines, critiques fast-takeoff narratives, and analyzes why enterprise AI adoption stalls on organizational bottlenecks rather than capability gaps.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-07T11:00:38.562840+00:00",
+        "tg_message_ids": [
+          319
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "6SqpSFP7vIU",
+            "url": "https://youtu.be/6SqpSFP7vIU",
+            "title": "Люксембург. Самые богатые в мире. Почему?",
+            "author": "Послезавтра",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Economic analysis of Luxembourg's wealth — tax haven status, investment flows, and cost of living — framed as a geopolitical/economic explainer.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-07T15:00:36.674336+00:00",
+        "tg_message_ids": [
+          320
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "V0NL3Hh92XE",
+            "url": "https://youtu.be/V0NL3Hh92XE",
+            "title": "AI Lets Amateurs Find Critical Zero-Days in Hours | Max Justicz",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Security researcher demonstrates using frontier AI models (Daybreak Blue, GLM 5.3) to discover zero-day vulnerabilities in apt and Android in hours; discusses implications for vulnerability disclosure timelines, package maintainer response, and the erosion of hacker skill barriers.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-07T19:00:34.360946+00:00",
+        "tg_message_ids": [
+          321
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "Q78dJ0vkWe8",
+            "url": "https://youtu.be/Q78dJ0vkWe8",
+            "title": "How To Build The Future: Paul Graham & Amjad Masad",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Amjad Masad on how Replit positioned itself for coding agents (agent architecture, user-obsessed product design), why enterprises adopt it ($10M projects → $250K), and the shift from \"vibe coding\" to deterministic agent workflows; includes first-hand account of shipping an agent that \"barely worked\" and the vision for \"self-driving companies.\"",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-07T23:00:33.792337+00:00",
+        "tg_message_ids": [
+          322
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "cB1GNO95iog",
+            "url": "https://youtu.be/cB1GNO95iog",
+            "title": "AI Swarms Won’t Cause Explosive Growth | Alex Imas",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Alex Imas (Google DeepMind) argues that AI capability growth won't drive explosive GDP growth because competitive markets compress output prices, firms operate as distributed intelligence systems, and labor shifts into new high-wage work rather than disappearing.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-08": {
+    "runs": [
+      {
+        "run_at": "2026-11-08T15:00:46.591885+00:00",
+        "tg_message_ids": [
+          323
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "qGf2Yvan4Wg",
+            "url": "https://youtu.be/qGf2Yvan4Wg",
+            "title": "Why Google wants to win the frontier conversation | Tulsee Doshi (Head of Product for Gemini)",
+            "author": "Lenny's Podcast",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Head of Product for Gemini on frontier AI PM work: model development as craft (60-20-20 framework for balancing shipping vs. R&D), writing evals, why the model itself has UX, how PMs skill up in frontier labs, Google's full-stack strategy, and the rising value of PMs in AI companies.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "pR7NCYKsA3o",
+            "url": "https://youtu.be/pR7NCYKsA3o",
+            "title": "OpenAI VP: How AI Changed My Family’s Fight Against Cancer | Ashley Alexander",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "VP of Product at OpenAI (Health) discusses using AI to support parents through cancer diagnosis and treatment — specific tactics: preparing for doctor visits, researching treatments, AI catching a risky treatment plan, and managing caregiver emotional load.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "0Yn_B_QGXuU",
+            "url": "https://youtu.be/0Yn_B_QGXuU",
+            "title": "Persuasion Models Outperform Claude and ChatGPT | Dan Lee",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Dan Lee (Nooks CEO) discusses training open-weight models to outperform Claude/ChatGPT on sales tasks, frames sales as persuasion vs. reasoning, and debuts Node (sales AI assistant); backed by $500M non-dilutive capital from General Catalyst.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-08T19:00:45.592047+00:00",
+        "tg_message_ids": [
+          324
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "XEJtFxyWlXk",
+            "url": "https://youtu.be/XEJtFxyWlXk",
+            "title": "Eyes-Off Autonomous Driving Arrives by 2028 | Brandon Basso",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Brandon Basso (Wayve) discusses end-to-end AI models replacing modular self-driving stacks, how physical AI learns safety intrinsically, and timeline predictions for eyes-off autonomous systems by 2028.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "-XL2gClQ2gg",
+            "url": "https://youtu.be/-XL2gClQ2gg",
+            "title": "Is AI Now Good Enough To Cure Cancer? | YC Paper Club",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 2,
+            "hook": "YC Paper Club on AI for biology: four researchers discuss how collapsing sequencing costs created a data problem in cancer care, what it takes to model cells vs molecules, what DNA language models learn, and emergent in-context learning in genome models.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-08T23:00:37.882295+00:00",
+        "tg_message_ids": [
+          325
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "DwrYJCnoHZs",
+            "url": "https://youtu.be/DwrYJCnoHZs",
+            "title": "Why Full AI Automation Fails in Production | Angela McNea",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Thread AI CEO explains why unconstrained AI agents fail in production — argues for explicit decision logic and human intervention points; draws on Palantir lessons and Army DevCom deployments; covers how software work changes when you can't fully automate.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "s_wkGlV-wr4",
+            "url": "https://youtu.be/s_wkGlV-wr4",
+            "title": "Frontier AI Models Have Gotten Worse at Writing | Ben Hylak",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Ben Hylak (Raindrop CTO) discusses why frontier models degrade at specific tasks as they scale, how to monitor agent failures in production, and the simulation-based approach to safely testing model upgrades without silent failures.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-12": {
+    "runs": [
+      {
+        "run_at": "2026-11-12T04:00:21.556345+00:00",
+        "tg_message_ids": [
+          336
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "7PaI5zF3Odw",
+            "url": "https://youtu.be/7PaI5zF3Odw",
+            "title": "Ashley Kramer ElevenLabs w  Sophia Dew",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Voice agents moving from pilots to production; case studies from Clover Health (Medicare), KPN (telecom verification), Deutsche Telekom (translation). Covers enterprise blockers, adoption timeline, and why voice preference matters.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-12T08:00:39.101652+00:00",
+        "tg_message_ids": [
+          337
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 4,
+            "backlog_size": 4,
+            "posting": 4,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "vlfCjWuv4es",
+            "url": "https://youtu.be/vlfCjWuv4es",
+            "title": "Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic",
+            "author": "AI Engineer",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Lydia Hallie (Anthropic, Claude Code dev relations) walks through what changed in best practices between older Claude models and 5.5 — what to keep, what's now overhead, what's newly possible. Assumes you're already using Claude Code.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "ibKLRKMgS2I",
+            "url": "https://youtu.be/ibKLRKMgS2I",
+            "title": "How You Deliver Words Matters More Than What AI Says | Alex Holt",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "ElevenLabs Field CTO walks through new Interaction Engine, agent orchestration tools, and NVIDIA partnership; positions voice delivery as the enterprise bottleneck and forecasts voice agents replacing IVR by end of 2026.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "pwZJcLZc3_Y",
+            "url": "https://youtu.be/pwZJcLZc3_Y",
+            "title": "How To Make More Money Than You Deserve (My 2027 Framework)",
+            "author": "Alex Hormozi",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Hormozi's personal wealth-building framework; portfolio structure, equity vs. salary arbitrage, and scaling mechanics across 10 companies doing $250M/yr.",
+            "card_slug": null
+          },
+          "4": {
+            "adapter": "youtube",
+            "source_id": "tljzvk45S8E",
+            "url": "https://youtu.be/tljzvk45S8E",
+            "title": "ПРОФЕССИЯ: РЕЖИССËР",
+            "author": "РЕЖУПРАВЛЕНИЕ Жоры Крыжовникова",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Russian film directors discuss career paths, creative choices, and working with actors — no AI, product, or platform mechanism content.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-12T16:00:34.029113+00:00",
+        "tg_message_ids": [
+          338
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "EDMEl1as1QU",
+            "url": "https://youtu.be/EDMEl1as1QU",
+            "title": "China Is Ahead on World Models for Robots | Anastasis Germanidis",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Runway's CEO discusses Praxis-1 (open-sourced world action model), why video pre-training transfers to robot control, production timelines for generalist robots, and the US-China race on physical AI. Tops NVIDIA's RoboLab 120 benchmark.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "QZhjswyoh0k",
+            "url": "https://youtu.be/QZhjswyoh0k",
+            "title": "How To Become Disgustingly Financially Literate",
+            "author": "Sandeep Swadia",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Personal wealth management framework (Freedom/Resilience/Ego/Enough) covering time-buying, market recovery, investment psychology, and defining sufficiency.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-12T20:00:24.560578+00:00",
+        "tg_message_ids": [
+          339
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "00iQmHkfYx8",
+            "url": "https://youtu.be/00iQmHkfYx8",
+            "title": "Why Frontier AI Labs Could Go Bankrupt | Ege Erdil",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "DeepMind engineer argues frontier AI labs are capital-intensive low-margin businesses (like airlines, not software monopolies), questions 2027 intelligence explosion timelines, estimates 20-year horizon for white-collar automation.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-09": {
+    "runs": [
+      {
+        "run_at": "2026-11-09T16:42:09.256163+00:00",
+        "tg_message_ids": [
+          326
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "zBROTIiHusc",
+            "url": "https://youtu.be/zBROTIiHusc",
+            "title": "1,000 days of Duolingo didn't work. So he built his own app with Codex.",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Solo founder built a voice learning app (Mural) using Codex and GPT-Live without knowing Swift; covers design prompts, real latency/cost numbers for voice AI, and how he uses a Lord of the Rings-themed agent system (Grok Bot) to delegate founder roles across 15 open tabs.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "aZU99RoTRw8",
+            "url": "https://youtu.be/aZU99RoTRw8",
+            "title": "Did Anthropic Cross Its RSI Warning Line? | Parv Mahajan",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "METR's analysis of Anthropic's R&D acceleration — 2x sustained since late 2025, why public models mask the actual pace, absence of near-term compute bottlenecks, and evidence Anthropic crossed its own internal warning threshold for acceleration.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-09T20:00:35.282332+00:00",
+        "tg_message_ids": [
+          327
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "SsSKJA0EHD4",
+            "url": "https://youtu.be/SsSKJA0EHD4",
+            "title": "I Tested Fable 5.2 vs Opus 5.5 on 5 Real Use Cases",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Direct model comparison (Fable 5.2 vs Claude Opus 3.5) across 5 concrete tasks: 3D code generation (travel video, racing game), website redesign, essay writing, and adversarial pushback. Shows prompts and outputs for each. Includes pattern for reducing AI slop in system prompts.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "5Qzs7OwwbWc",
+            "url": "https://youtu.be/5Qzs7OwwbWc",
+            "title": "Any Good Brand is a Cult",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Alyssa Bonanno (Better Half) on how consumer brands function as secular religions with mythology and ritual; case studies from Polymarket, Equinox, and Bryan Johnson campaigns; discussion of algorithmic feeds and information culture.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
   }
 }
