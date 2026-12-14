@@ -1,0 +1,43 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-14T03:01:11.502024+00:00",
+      "tg_message_ids": [
+        449
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "IOXfu1ZF8uM",
+          "url": "https://youtu.be/IOXfu1ZF8uM",
+          "title": "Chatbots Will Trigger a Custom Manufacturing Boom | Jim Belosic",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Founder of SendCutSend discusses how AI chatbots are democratizing custom manufacturing (removing CAD skill barriers), why US reshoring is happening, and what VCs get wrong about hardware. Also covers energy bottlenecks starving factories of grid power.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
