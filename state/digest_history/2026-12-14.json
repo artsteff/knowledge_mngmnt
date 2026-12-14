@@ -38,6 +38,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-14T19:01:28.468618+00:00",
+      "tg_message_ids": [
+        450
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "hB4yAy21sjk",
+          "url": "https://youtu.be/hB4yAy21sjk",
+          "title": "Unchecked AI Self-Improvement Risks Catastrophe | Adam Gleave",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "FAR.AI's Adam Gleave discusses detection methods for AI deception and reward hacking (including their \"dishonest.ai\" probes), empirical evidence of scheming in Gemini and other models, and argues alignment is tractable if labs tighten post-training and avoid shortcuts during recursive self-improvement.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
