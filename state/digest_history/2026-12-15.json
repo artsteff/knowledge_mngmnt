@@ -1,0 +1,43 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-15T03:00:56.332163+00:00",
+      "tg_message_ids": [
+        451
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "2lDQHLyMngI",
+          "url": "https://youtu.be/2lDQHLyMngI",
+          "title": "ChatGPT Skydive Is Blowing My Mind (It Can Play Video Games for You)",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Hands-on demo of ChatGPT Skydive (voice-controlled computer use) across four tasks — StarCraft II, browser painting, Google Sheets data aggregation, Cyberpunk 2077 — with explicit gaps where the agent struggles.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
