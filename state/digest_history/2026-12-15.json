@@ -127,6 +127,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-15T19:01:08.170211+00:00",
+      "tg_message_ids": [
+        454
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "PLr85QQrEG8",
+          "url": "https://youtu.be/PLr85QQrEG8",
+          "title": "Why 2027 Is the Year AI Agents Leave Engineering | Andrew Berman",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Runlayer CEO on deploying agent fleets at 100-to-1 agent-to-human ratio; how Klaviyo runs hundreds of agents on production data; why governance and security layers matter more than model capability alone for enterprise adoption.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "cg-hhrSNXtg",
+          "url": "https://youtu.be/cg-hhrSNXtg",
+          "title": "AI Startups Need To Find Product Market Fit Every Quarter",
+          "author": "Y Combinator",
+          "source_type": "video",
+          "score": 2,
+          "hook": "DoorDash co-founder Andy Fang discusses early product decisions (suburban focus, restaurant selection), lean startup principles, and how AI is changing engineering velocity at scale — individual engineers completing quarter-long migrations in two weeks; smaller teams with bigger token budgets.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
