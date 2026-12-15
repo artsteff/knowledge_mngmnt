@@ -38,6 +38,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-15T07:01:01.448506+00:00",
+      "tg_message_ids": [
+        452
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "v5KGD9z5ygY",
+          "url": "https://youtu.be/v5KGD9z5ygY",
+          "title": "Open Source Models Will Beat Frontier Labs | Simran Singh",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Simran Singh (Monaco Research) on frontier vs. open-source AI economics, Anthropic's near-term market position, GPU bottlenecks, power costs, and how traders are pricing AI compute constraints and model adoption risk.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
