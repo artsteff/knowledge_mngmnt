@@ -77,6 +77,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-15T15:01:19.796632+00:00",
+      "tg_message_ids": [
+        453
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "fWtz2rP38vs",
+          "url": "https://youtu.be/fWtz2rP38vs",
+          "title": "\"Cooked” to model of the year: How on earth did Google take the AI lead?",
+          "author": "Lenny's Podcast",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Post-training lead at Google DeepMind explains how Gemini Neon went from written-off to \"model of the year\"—concrete behavior goals (hallucination, over-scoping), supervised fine-tuning vs RL tradeoffs, design feedback loops with UX teams, and recursive self-improvement from the inside.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "O-xcHjRIBic",
+          "url": "https://youtu.be/O-xcHjRIBic",
+          "title": "Memory Prices Could Top in 6 to 12 Months | Ted Zhang",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Macro investor with zero AI exposure discusses Fed tightening, memory stock cyclicality, AI infrastructure credit constraints, and deflationary pressure from AI agents and robotics. No transcript yet — claims are structural (memory price tops in 6-12mo, AI-driven cyber risk, persistent agents as deflationary) but description doesn't specify evidence or mechanism.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
