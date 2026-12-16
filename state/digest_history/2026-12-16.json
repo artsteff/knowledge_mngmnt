@@ -78,6 +78,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-16T15:01:02.638951+00:00",
+      "tg_message_ids": [
+        457
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "3z-x8C091sw",
+          "url": "https://youtu.be/3z-x8C091sw",
+          "title": "Ara Kharazian Ramp w  Theo",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Ramp's enterprise spend data shows AI adoption reality vs. SF hype — single-digit AI spend growth (not hypergrowth), Anthropic down 9 points market share in 6 months despite leading in coding agents, why frontier model leadership no longer guarantees enterprise lock-in.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
