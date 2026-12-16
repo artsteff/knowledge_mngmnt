@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-16T03:00:27.754792+00:00",
+      "tg_message_ids": [
+        455
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "KIvriU0LRIA",
+          "url": "https://youtu.be/KIvriU0LRIA",
+          "title": "AI Swarms Will Soon Solve Frontier Math & Physics | Eno Reyes",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Factory CTO on multi-agent orchestration platform (Workstreams): how agent swarms coordinate at scale, interface design for thousands of agents, human role in swarms, application to scientific discovery, autonomous CVE remediation. First-hand account from founder shipping this.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "xNxGqIOOaCE",
+          "url": "https://youtu.be/xNxGqIOOaCE",
+          "title": "Law Firms Will Lead AI Diffusion by 2027 | Dan Ashton",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Dan Ashton (Brainco CEO, $150M Series B) argues enterprise AI adoption lags model capabilities due to organizational friction—politics, incentives, missing data layers—and predicts which sectors (law firms named) will lead diffusion by 2027; covers ROI measurement and healthcare automation examples.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
