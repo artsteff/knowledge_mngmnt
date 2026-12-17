@@ -38,6 +38,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-17T15:01:04.683138+00:00",
+      "tg_message_ids": [
+        460
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "djh-aPjRX4g",
+          "url": "https://youtu.be/djh-aPjRX4g",
+          "title": "AI Entered a Soft Takeoff for White-Collar Work | Doug O’Laughlin",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Semiconductor analyst Doug O'Laughlin on AI hardware demand cycles—flattening ARR growth, inventory digestion, memory spread dynamics (DRAM vs NAND), and where next demand vectors (cybersecurity, hands-off compute) emerge. Investor-focused framing on staying unlevered through the cycle.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "y556dhUHnM8",
+          "url": "https://youtu.be/y556dhUHnM8",
+          "title": "How to Use “Make With AI”in Effect Maker with @varunraikar​",
+          "author": "YouTube Creators",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Tutorial on YouTube's \"Make with AI\" feature in Effect Maker — how creators use generative tools to build custom effects. Features a named creator (Varun Raikar) demonstrating the New Year Celebration effect as a worked example.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
