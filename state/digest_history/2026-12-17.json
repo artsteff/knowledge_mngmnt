@@ -1,0 +1,43 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-17T07:00:56.067196+00:00",
+      "tg_message_ids": [
+        459
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "yHMRB3ArzE4",
+          "url": "https://youtu.be/yHMRB3ArzE4",
+          "title": "Open Source AI Agents Build Themselves | Dillon Rolnick",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Dillon Rolnick (Nous Research) on building Hermes Agent for mobile using the agent itself; covers open model alignment, why Apple hasn't shipped competitive mobile agents, and scaling an open-source agent harness with 7,000 GitHub contributors.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
