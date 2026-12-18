@@ -39,6 +39,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-18T15:02:47.187259+00:00",
+      "tg_message_ids": [
+        462
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "hp4BChxpqpM",
+          "url": "https://youtu.be/hp4BChxpqpM",
+          "title": "Biology Is Entering a Golden Age by 2027 | Anthropic",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Eric Kauderer-Abrams (Anthropic Head of Life Sciences) on Claude Conjectures—a catalog of AI-generated biological hypotheses tested via agent teams over two months—and $100M in grants for academic labs to validate them. Covers how agents developed \"research taste,\" why lab throughput is now the constraint, and scaling of scientific discovery with model capability.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
