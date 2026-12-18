@@ -68,6 +68,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-18T19:01:10.737276+00:00",
+      "tg_message_ids": [
+        463
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "AiB4W4It5P0",
+          "url": "https://youtu.be/AiB4W4It5P0",
+          "title": "You’ll Have an Optimus Prime Robot in 3 Years | Bertie Thomson",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Hasbro's AI studio building a \"Character OS\" platform to license classic IP (Optimus Prime, Miss Scarlet) as interactive AI characters; covers voice-actor partnerships, content moderation, and strategy to use familiar franchises as adoption vectors for home robots.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
