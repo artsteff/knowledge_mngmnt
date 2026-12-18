@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-18T03:00:24.069532+00:00",
+      "tg_message_ids": [
+        461
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "oHBsBaaDavY",
+          "url": "https://youtu.be/oHBsBaaDavY",
+          "title": "Enterprise Agentic Workflows Go Mainstream in 2027 | Kong",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Kong CEO on enterprise AI gateway patterns (three distinct types), the Dragos zero-data-retention breach, multi-agent coordination gaps, and why enterprises are routing agentic workloads with sovereign geo-constraints heading into 2027.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "h2zEvPhjzak",
+          "url": "https://youtu.be/h2zEvPhjzak",
+          "title": "AI Evolution Is Breaking Market Forecasting | Stephen Sikes",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "CEO of Public (retail trading platform) discusses launching Public Pro, an AI-native trading interface shifting from button-clicking to agentic workflows; covers how AI is compressing market time horizons and creating volatility, plus practical advice on AI adoption for traders.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
