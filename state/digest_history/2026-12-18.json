@@ -107,6 +107,56 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-18T23:00:59.353087+00:00",
+      "tg_message_ids": [
+        464
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "vkLTVLhaXoU",
+          "url": "https://youtu.be/vkLTVLhaXoU",
+          "title": "Compute Is Being Priced Like Crude Oil | Andrawes Bahou",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Andrawes Bahou (Compute Desk CEO) explains how AI compute commoditizes via price-reporting agencies pulling live transaction data, why long-term contracts over-hedge the market, and how compute futures could enable shorter GPU terms.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "w3uTwwXi7eg",
+          "url": "https://youtu.be/w3uTwwXi7eg",
+          "title": "Encryption Will Last 2 Years Instead of 20 | Jeetu Patel",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Cisco's CPO discusses why AI forces cybersecurity from static patching to agentic defense, cryptographic algorithm lifespans shrinking from 20 years to 2, token efficiency as a security exposure, and Cisco's open-source Shirudo collaboration with OpenAI.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
