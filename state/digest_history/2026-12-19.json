@@ -96,6 +96,46 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-19T23:00:22.242885+00:00",
+      "tg_message_ids": [
+        468
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "BhTaYLUIxA0",
+          "url": "https://youtu.be/BhTaYLUIxA0",
+          "title": "Jensen Huang Won’t Be Forced Out Again | Calder McHugh",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Politico tech reporter breaks down congressional AI regulation hearings (Jensen Huang, Howard Lutnick), state-level AI pacing and RSI bans vs federal approaches, religious voter fracturing over AI policy, and Anthropic IPO wealth flows through EA networks and dark money 501(c)(4)s.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "UlRHLVPpkm8",
+          "url": "https://youtu.be/UlRHLVPpkm8",
+          "title": "Robotics Gets Much Easier Next Year | Matei Zaharia",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Matei Zaharia (Databricks CTO) on Genie agent outperforming frontier models on enterprise data, $8B revenue run rate mechanics, and StarLab research in robotics and AI for science.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
