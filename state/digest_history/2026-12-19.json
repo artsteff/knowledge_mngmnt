@@ -28,6 +28,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-19T15:00:20.519016+00:00",
+      "tg_message_ids": [
+        466
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "n7vDUFWNwtY",
+          "url": "https://youtu.be/n7vDUFWNwtY",
+          "title": "GPT 6.3 Astra Rebuilt the Epstein Files | Thijs Simonian",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Thijs Simonian used GPT-6.3 Astra to reconstruct shredded documents from the Epstein files in a two-prompt experiment that went viral (50M views). Discussion covers why AI labs don't understand their own model capabilities yet, and why execution by ordinary people—not model intelligence—is now the bottleneck for solving open mysteries.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
