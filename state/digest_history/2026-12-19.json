@@ -57,6 +57,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-19T19:01:13.431857+00:00",
+      "tg_message_ids": [
+        467
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "E0HhA_RojfU",
+          "url": "https://youtu.be/E0HhA_RojfU",
+          "title": "AI Hackers Don’t Need Zero-Days to Win | Snehal Antani",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Snehal Antani (Horizon3 CEO) on AI-powered hacking tools exploiting tech debt, nation-state embedded infrastructure operating in \"gray zone\" below war threshold, and predicted budget shift from AI revenue pilots to cyber hardening over next six months.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
