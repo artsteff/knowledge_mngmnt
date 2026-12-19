@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-19T03:00:24.714121+00:00",
+      "tg_message_ids": [
+        465
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "fw5KuYmTzCk",
+          "url": "https://youtu.be/fw5KuYmTzCk",
+          "title": "Every Purchase Will Use AI in 10 Years | Casey Klyszeiko",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Amex's Casey Klyszeiko on early agentic commerce data—$240 avg ticket, 80% of purchases going to new merchants, tokenization + step-up auth as trust layers, integrations with OpenAI/Stripe/Shopify/Gemini.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
