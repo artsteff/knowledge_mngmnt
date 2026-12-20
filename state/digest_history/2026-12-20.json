@@ -145,6 +145,46 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-20T23:00:26.204416+00:00",
+      "tg_message_ids": [
+        473
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "DC8diVhtAds",
+          "url": "https://youtu.be/DC8diVhtAds",
+          "title": "The Tech and Media Trends of 2026, Explained | Ruby Justice Thelot",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Year-end awards covering 2026 internet culture touchstones — memes, tech Twitter discourse, AI agents, creator trends, and brand positioning. Format is cultural commentary, not mechanism analysis.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "JfnXh6uYIJ0",
+          "url": "https://youtu.be/JfnXh6uYIJ0",
+          "title": "Why the NSA’s AI Encryption Warning Was Cryptic | Lee Klarich",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Lee Klarich (Palo Alto Networks CPTO) on NSA's post-quantum cryptography warning, enterprise migration timelines (3–6 months for critical encryption), and why AI-driven security agents will eventually favor defenders over attackers.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
