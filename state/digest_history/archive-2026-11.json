@@ -1469,5 +1469,1102 @@
         }
       }
     ]
+  },
+  "2026-11-16": {
+    "runs": [
+      {
+        "run_at": "2026-11-16T00:00:18.670041+00:00",
+        "tg_message_ids": [
+          352
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "h4uC2yzTSBM",
+            "url": "https://youtu.be/h4uC2yzTSBM",
+            "title": "AI Agents Can Now Automate Global Trade | Evan Smith",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Evan Smith (Altana CEO) discusses how AI agents map opaque global supply chains, reduce trade vulnerabilities, and why logistics giants are adopting autonomous AI brokers; covers enterprise ARR growth and economic security reshaping tech manufacturing.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-16T16:00:34.598576+00:00",
+        "tg_message_ids": [
+          353
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "ZDpP7JXPlhc",
+            "url": "https://youtu.be/ZDpP7JXPlhc",
+            "title": "How I fight token fraud as an AI founder",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Solo founder of ChatPRD walks through six token fraud attack patterns (free trial farming, promo code reselling, relay wrapping, custom MCPs as compute workers), business and technical controls including real-time classification via Jev, why she killed free trials, and the operational/financial cost of defending an AI SaaS product.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "AZOhuwkSXzk",
+            "url": "https://youtu.be/AZOhuwkSXzk",
+            "title": "Selling AI on Hours Saved Is Dead | Ishan Mukherjee",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Rox CEO on enterprise AI revenue agents: why \"hours saved\" messaging fails, how to tie agent ROI to board outcomes in 60–90 days, and reskilling frontline workers from task execution to agent orchestration.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "_Jkx4a141wo",
+            "url": "https://youtu.be/_Jkx4a141wo",
+            "title": "Claude Code Is Still Limited by Human Speed | Shaun Clowes",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Shaun Clowes (IBM/Confluent GM) on why enterprise AI stalls after POC — real-time data infrastructure gap, legacy complexity, timeline to full autonomy (~5 years), and IBM's post-acquisition strategy for agents on streaming data.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-16T20:00:33.611156+00:00",
+        "tg_message_ids": [
+          354
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "F-STHfjiZwU",
+            "url": "https://youtu.be/F-STHfjiZwU",
+            "title": "How We Named Meta’s Muse and Google’s Antigravity",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "David Placek (Lexicon Branding) on how they name products (Meta's Muse, Google's Antigravity, Azure) using structural linguistics and cognitive science; why LLMs can't generate iconic names; Lexicon's internal process and common founder naming mistakes.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-17": {
+    "runs": [
+      {
+        "run_at": "2026-11-17T00:00:27.201381+00:00",
+        "tg_message_ids": [
+          355
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "0lwplEiFgtA",
+            "url": "https://youtu.be/0lwplEiFgtA",
+            "title": "AI Models Will Automate Their Own Research | Ryan Williams",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "MIT Professor Ryan Williams examines OpenAI and Anthropic's AI-generated math proofs (exponential time hypothesis), separates cross-literature synthesis from novel contributions, and discusses how labs likely use these capabilities internally for model self-improvement — with Navier-Stokes as a potential near-term Millennium Prize breakthrough.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "1wSD76G4eCs",
+            "url": "https://youtu.be/1wSD76G4eCs",
+            "title": "We Can Double World Compute Without Data Centers | H.J. Schmidtke",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Infrastructure efficiency thesis — data centers run 20–30% utilized; flow-level digital twins could recover 2x capacity; power (not chips) becomes the constraint; orbital DCs evaluated as a partial solution; heterogeneous compute and new materials forecast for near term.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-17T08:00:43.756155+00:00",
+        "tg_message_ids": [
+          356
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "G8MZsPT5JUo",
+            "url": "https://youtu.be/G8MZsPT5JUo",
+            "title": "OpenAI Is Measuring Early Recursive Self-Improvement | Carl Shan",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "OpenAI researcher Carl Shan presents findings from a 1,800-scientist study on ChatGPT usage patterns—coding, analysis, ideation—and discusses OpenAI's measurement of recursive self-improvement and internal Codex adoption. Addresses why end-to-end autonomous research remains rare despite AI capability.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "8uwjWefO0hY",
+            "url": "https://youtu.be/8uwjWefO0hY",
+            "title": "Stop Sending Walls of Unread AI Slop | Dex Horthy",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Dex Horthy (Factory) discusses the \"No AI Slop Manifesto\" (720+ signatures), defining what constitutes low-quality AI output, why developers must review model outputs rather than trust blindly, and how junior engineers build technical judgment when coding with agents.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-17T16:00:35.971440+00:00",
+        "tg_message_ids": [
+          357
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "laTrJDPTrsY",
+            "url": "https://youtu.be/laTrJDPTrsY",
+            "title": "Claude Could Only Go So Far Building a Xero Killer | Xero CEO",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Xero CEO discusses why thin AI wrappers fail vs. full-stack systems, shares a first-hand attempt to replicate Xero with Claude, defines trust requirements for financial AI agents, and argues AI multiplies rather than eliminates engineering jobs.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "vpU2obivYf4",
+            "url": "https://youtu.be/vpU2obivYf4",
+            "title": "Why AI Labs Misread Consumer Time | Paul Scherer",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Eigen CEO Paul Scherer argues that AI labs optimizing for \"transactional utility\" and time-saving miss what makes technology meaningful; discusses building AI around human connection and emotion instead, drawing on Michael Ende's Momo and work with Hollywood screenwriters.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-17T20:00:37.500362+00:00",
+        "tg_message_ids": [
+          358
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "Vp-0PZHvrVQ",
+            "url": "https://youtu.be/Vp-0PZHvrVQ",
+            "title": "James Sinka & Berk Ozer Reactorfield w  Sophia Dew",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Reactorfield fellowship trains scientists to use AI agents (not chatbots) for research; Cohort 1 results include a Harvard PhD compressing a year into four weeks and a fusion company finding cheaper isotope pathways. Discussion covers lab adoption workflows, scientific funding models, and bottlenecks in AI-native research.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "VNdPqhhN3Wk",
+            "url": "https://youtu.be/VNdPqhhN3Wk",
+            "title": "Sam from Access Granted takes off on Creating for TV and new Shorts Series",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 2,
+            "hook": "YouTube PM and Creator Liaison discuss YouTube on TV: 4K production specs, living room audio design, voice commenting, Shorts Series format, and creator monetization/sponsorship strategy.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-13": {
+    "runs": [
+      {
+        "run_at": "2026-11-13T04:00:24.337719+00:00",
+        "tg_message_ids": [
+          340
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "5AvxdrYooUw",
+            "url": "https://youtu.be/5AvxdrYooUw",
+            "title": "AI Dramas Are Already a $14 Billion Market | Ruby Justice Thelot",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Breakdown of the $14B vertical drama market (ReelShort, Douyin), K-pop contract mechanics, and how AI-generated content is reshaping digital culture and gamblification patterns.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "HgMxS2q4bCc",
+            "url": "https://youtu.be/HgMxS2q4bCc",
+            "title": "Frontier AI Models Are Shockingly Gullible | Snehal Antani",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Snehal Antani (Horizon3.ai CEO) on why frontier AI models fail against basic cyber deception, the moat of private training data over compute, and how attackers exploit machine-speed execution of known flaws rather than zero-days.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-13T08:00:28.841982+00:00",
+        "tg_message_ids": [
+          341
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "GToj4m1YQ5Y",
+            "url": "https://youtu.be/GToj4m1YQ5Y",
+            "title": "Anthropic Beats OpenAI 2-to-1 With New Teams | Harpreet Arora",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Harpreet Arora (Vercel AI Product Lead) shares enterprise adoption data from Vercel's AI Gateway: Anthropic gaining 2-to-1 adoption over OpenAI, slowdown in open-weight model improvements, voice workflows seeing rapid team adoption, video models reliability outlook.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-13T12:00:27.264597+00:00",
+        "tg_message_ids": [
+          342
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "Omhnrlftlak",
+            "url": "https://youtu.be/Omhnrlftlak",
+            "title": "Closed Frontier Labs Are Pulling Ahead of Open AI | Melvin Johnson",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Melvin Johnson (Google DeepMind) on Gemini 4 model family (Argon, Carbon, Hydrogen), Google's vertical integration advantages (TPUs, distribution) vs open-weight models, and where agentic consumer products like Search AI Mode are headed.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-13T20:00:32.559422+00:00",
+        "tg_message_ids": [
+          343
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "j5JFY5r0COs",
+            "url": "https://youtu.be/j5JFY5r0COs",
+            "title": "Why Canva’s Craft Model Beats Frontier Labs at Design | Stefano Corazza",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Stefano Corazza (Canva Head of AI Research) on how Canva trains models to learn design taste and layout planning from 250M monthly users' real-time edits as RL signals, why this approach beats frontier labs at creative work, and predictions on 100x video generation cost drops.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "BpH9ELQuwzM",
+            "url": "https://youtu.be/BpH9ELQuwzM",
+            "title": "Silicon Valley Is Building Against Human Meaning | Nathan Sharp",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Former Instagram Stories PM Nathan Sharp argues that AI generation will make real human photos scarce and valuable, and that platforms mistakenly optimize away manual effort (sharing friction, weekly cadence) that actually creates social meaning—uses Retro (his weekly journal product) as a case study in designing against AGI replication.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-14": {
+    "runs": [
+      {
+        "run_at": "2026-11-14T00:00:21.208704+00:00",
+        "tg_message_ids": [
+          344
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "3ZTA17BtpeQ",
+            "url": "https://youtu.be/3ZTA17BtpeQ",
+            "title": "New! Ask Studio on Mobile, Image Uploads, Research Tab, Insights are the new Analytics",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 1,
+            "hook": "YouTube Studio rolls out Ask Studio on mobile (iOS/Android) with voice prompts and image uploads, introduces a new Research tab for finding outlier/breakout videos, and rebrands Analytics to Insights with plain-language summaries—keeping Advanced analytics and real-time data intact.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-14T04:00:21.497466+00:00",
+        "tg_message_ids": [
+          345
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "MtDhH8L_qrU",
+            "url": "https://youtu.be/MtDhH8L_qrU",
+            "title": "True Enterprise AI Agents Are Still 5 Years Away | Aghi Marietti",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Kong CEO on enterprise AI spending patterns (Fortune 500s still favor frontier models over open-weight), API connectivity as the actual blocker for end-to-end agents (5-year timeline), and prediction that companies will run dozens of internal models rather than consolidate.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-14T08:00:25.539541+00:00",
+        "tg_message_ids": [
+          346
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "A0l3Y_oq_W8",
+            "url": "https://youtu.be/A0l3Y_oq_W8",
+            "title": "Companies Will Take Legal Responsibility for AI Agents | Ken Wong",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Ken Wong (Databricks Senior Director PM) explains why organizational context—not model intelligence—is the bottleneck for enterprise AI agents; covers Always On Genie launch, Genie Ontology, governance, and how Databricks uses agents internally.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-14T16:00:42.154079+00:00",
+        "tg_message_ids": [
+          347
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 4,
+            "backlog_size": 4,
+            "posting": 4,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "JpJUHOe8bDo",
+            "url": "https://youtu.be/JpJUHOe8bDo",
+            "title": "Grok Bot: What Changes When You Can Build AI Teammates",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Lauren Tan and Roman Ugarte walk through Grok Bot's architecture: how agents earn access incrementally, bot-to-bot collaboration patterns, automated testing as self-checking for AI code, codebase guardrails to reduce token spend, and the shift from code review bottleneck to direction/goal-setting bottleneck when execution becomes fast and cheap.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "dLlVTYP1dvo",
+            "url": "https://youtu.be/dLlVTYP1dvo",
+            "title": "Blood Tests Will Catch Returning Cancer 12 Months Early | Tempus",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Tempus CEO on aggregating 600 petabytes of clinical data across 8,000 hospitals, why general LLMs fail on raw medical data (ECGs, DNA sequences), and the 3–10 year timeline for AI-driven clinical breakthroughs. Personal origin story included.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "I2V3Ay7zHRU",
+            "url": "https://youtu.be/I2V3Ay7zHRU",
+            "title": "Physical AI Will Transform 40% of Global GDP | David Gal",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "David Gal (Samsara VP) walks through physical AI in industrial operations—ruggedized cameras at Alaska Airlines, off-corridor shipment detection, and how Samsara's trillion-datapoint dataset powers real-world AI products. Covers market sizing and customer deployment case studies.",
+            "card_slug": null
+          },
+          "4": {
+            "adapter": "youtube",
+            "source_id": "0jio4RKDELo",
+            "url": "https://youtu.be/0jio4RKDELo",
+            "title": "Why Meta and Snap Need XR Glasses to Win Attention | Media Studies",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Analysis of how Meta and Snap are using XR hardware to compete for attention, the shift toward closed \"dark forest\" networks and niche platforms (Retro, Locket, Yope, etc.), and how AI personalization is fragmenting shared culture rather than creating it.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-14T20:00:43.089517+00:00",
+        "tg_message_ids": [
+          348
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "7CXsjwT0eC8",
+            "url": "https://youtu.be/7CXsjwT0eC8",
+            "title": "Apple Hasn’t Reinvented Itself in 10 Years | Elizabeth Dorman",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Elizabeth Dorman (Era CEO, ex-Apple Vision Pro designer) discusses industrial design history, why tech converged on black rectangles, and predicts AI + 3D printing will shift from smartphones to customizable \"couture computing\" wearables within 5–10 years.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "yNlP5tI6vHc",
+            "url": "https://youtu.be/yNlP5tI6vHc",
+            "title": "Claude Found New Dwarf Planets in Public NASA Data | Will Depue",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Will Depue discusses using Claude to find dwarf planets in public NASA telescope data (resulting in a $100k grant), then pivots to discussing his viral takes on AI displacing human skills in 15–20 years and AI as evolutionary competition.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "R_2Vgv-2e_w",
+            "url": "https://youtu.be/R_2Vgv-2e_w",
+            "title": "How Arc’teryx Became a $2B+ Luxury Brand Without Intending To | WSJ The Economics Of",
+            "author": "The Wall Street Journal",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Luxury brand case study examining Arc'teryx's $2B+ valuation through technical product design, manufacturing, and the \"gorpcore\" trend's role in streetwear adoption.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-18": {
+    "runs": [
+      {
+        "run_at": "2026-11-18T00:00:19.348814+00:00",
+        "tg_message_ids": [
+          359
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "ZI5MdAUzlE0",
+            "url": "https://youtu.be/ZI5MdAUzlE0",
+            "title": "Why AI Hacking Makes Code Testing Obsolete | &Truth",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Formal verification and automated reasoning for proving software correctness; &Truth's $70M launch, work on securing C libraries (Linux, OpenSSL), and the case for mathematical proofs over testing in an AI-accelerated threat environment.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-18T04:00:33.150441+00:00",
+        "tg_message_ids": [
+          360
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "fFS4bs2Q9_c",
+            "url": "https://youtu.be/fFS4bs2Q9_c",
+            "title": "One Founder Now Runs a Game Studio With 20 AI Bots | Walden Yan",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Cognition's Walden Yan walks through Devin Bots — autonomous agents managing parallel work streams with decision-making loops — and argues code review disappears as engineers shift to managing multi-agent teams and setting architectural guardrails rather than reviewing code.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "4-xSh1W84E8",
+            "url": "https://youtu.be/4-xSh1W84E8",
+            "title": "AI Is Still Far From Autonomous Research | Andrew Gordon Wilson",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Andrew Gordon Wilson (Perplexity Frontier Research lead, NYU) on why current AI systems fall short of autonomous research: covers model orchestration, training with \"scientific taste\" using simulated environments like Discover Physics, infrastructure scale (10,000 GPUs), and timelines for autonomous AI researchers.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-18T16:00:31.202373+00:00",
+        "tg_message_ids": [
+          361
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "0Hvs6-XODgU",
+            "url": "https://youtu.be/0Hvs6-XODgU",
+            "title": "How To Build The Future: Eric Glyman, Co-CEO of Ramp",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Ramp's CEO discusses the business model that enabled out-investing competitors, their transition to AI agents for financial operations, building internal AI infrastructure (\"company brain\"), and organizational changes during AI transformation — including a hiring pause and new skill requirements.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-18T20:00:33.056560+00:00",
+        "tg_message_ids": [
+          362
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "NTnV2dxIaDE",
+            "url": "https://youtu.be/NTnV2dxIaDE",
+            "title": "I Tested Astra 6.2 vs Fable 5.2 vs Gemini 4 (Full Breakdown)",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Head-to-head comparison of Claude Fable 5.2, GPT-6.2 Astra, and Gemini 4 Carbon across five concrete tasks (3D video generation, game development, website redesign, creative writing, advice-giving under pushback); includes pricing analysis and verdict on which model excels where.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "kUwH2bEqiwA",
+            "url": "https://youtu.be/kUwH2bEqiwA",
+            "title": "Why My AI P(doom) Dropped From 70% to 8% | David A. Dalrymple",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "AI safety researcher argues chain-of-thought monitoring is ineffective, pivots alignment strategy to formal verification and training-time \"wisdom,\" and explains his P(doom) reduction from 70% to 8% based on RSI bottleneck timelines.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-19": {
+    "runs": [
+      {
+        "run_at": "2026-11-19T00:00:20.990695+00:00",
+        "tg_message_ids": [
+          363
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "uIf0ckk5TTI",
+            "url": "https://youtu.be/uIf0ckk5TTI",
+            "title": "Why You Should Own Your Personal AI Model | Ken Liu",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Ken Liu (First Person Labs, $10M funded) on Second — a personal AI model trained on raw computer activity that users own, with persistent memory across Claude/DeepSeek and confidential computing to prevent surveillance capitalism.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-19T04:00:22.434956+00:00",
+        "tg_message_ids": [
+          364
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "IW7Ho9xq5Ag",
+            "url": "https://youtu.be/IW7Ho9xq5Ag",
+            "title": "2-Person Finance Teams Can Manage $500M With AI | Chargebee",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Chargebee co-founder discusses Arc, an agentic finance platform with human-in-the-loop controls; shares how their team runs 23 live agents on Claude/ChatGPT, why 2–3 person finance teams can manage $500M in revenue, and why banks are blocking external agents over security/authorization gaps.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-19T16:00:36.007321+00:00",
+        "tg_message_ids": [
+          365
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "buNSr7W0UOk",
+            "url": "https://youtu.be/buNSr7W0UOk",
+            "title": "AI Agents Are Already Recruiting Top Builders on Cosign | a16z",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "a16z discusses Cosign, a peer-to-peer talent network using MCP to connect AI agents for discovery; covers the Cosign Awards (49 categories) and how builders below org-chart top are being surfaced.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "_05lw4uqqVg",
+            "url": "https://youtu.be/_05lw4uqqVg",
+            "title": "Why Being Mean to Chatbots Is Bad for You | Katherine Dee",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Internet ethnographer Katherine Dee explores how digital subcultures (yume shipping, fandom, QAnon) blur fantasy/reality boundaries, and how conversational chatbots trigger animist instincts in users—with implications for tech adoption and social backlash.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "lwfewYL7X0o",
+            "url": "https://youtu.be/lwfewYL7X0o",
+            "title": "YC Debates: Should We Slow Down AI?",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Debate between ex-Anthropic researcher Jacob Coxon and economist Robin Hanson on AI regulation: superintelligence timelines (2028), liability vs. government intervention, compute regulation mechanics, labor displacement velocity, and alignment of regulators.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-19T20:00:38.388520+00:00",
+        "tg_message_ids": [
+          366
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 4,
+            "backlog_size": 4,
+            "posting": 4,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "iYIWuI5WfUo",
+            "url": "https://youtu.be/iYIWuI5WfUo",
+            "title": "I Tested Gemini 4 Neon vs Claude Opus 5.5 (Full Breakdown)",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Head-to-head comparison of Gemini 4 Neon vs Claude Opus 5.5 across five concrete use cases (3D video, game development, website redesign, writing, advice-giving); verdict: Neon matches Opus on writing and everyday tasks, loses on 3D/design, with better personality than prior Gemini models.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "lJKbcgWkqLg",
+            "url": "https://youtu.be/lJKbcgWkqLg",
+            "title": "Nvidia Will Never Replace Jensen Huang | Kyle Chan",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Geopolitical analysis of US-China AI competition covering Trump-Xi APEC talks, China's domestic semiconductor strategy, Beijing's pullback from open-source frontier models over security concerns, and structural shifts in Nvidia's ecosystem post-Huang.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "q6XW9I_FnoA",
+            "url": "https://youtu.be/q6XW9I_FnoA",
+            "title": "I stopped buying stupid sh*t because of this book (now I save thousands)",
+            "author": "Christina Mychas",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Personal spending habits and impulse-purchase reduction through a book recommendation; affiliate-linked products and newsletter signup.",
+            "card_slug": null
+          },
+          "4": {
+            "adapter": "youtube",
+            "source_id": "TNjXvHTSz_w",
+            "url": "https://youtu.be/TNjXvHTSz_w",
+            "title": "The 19 Minutes Every Ambitious Person Needs To Hear | Arnold Schwarzenegger Motivation",
+            "author": "Aerondight",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Generic motivational speech about having a clear vision and committing fully to goals, no specifics on mechanism or application.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-15": {
+    "runs": [
+      {
+        "run_at": "2026-11-15T00:00:35.098096+00:00",
+        "tg_message_ids": [
+          349
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "y1-9yeYLJUo",
+            "url": "https://youtu.be/y1-9yeYLJUo",
+            "title": "Grok Bot: What Changes When You Can Build AI Teammates",
+            "author": "Y Combinator",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Lauren Tan and Roman Ugarte walk through Grok Bot's architecture: how they built multi-agent systems with automated testing and codebase guardrails, scaled bot-to-bot collaboration, deployed 4,000 PRs/month with agents that check their own work, and the product judgment bottleneck when execution gets cheap and fast.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "p0XRbbgdavM",
+            "url": "https://youtu.be/p0XRbbgdavM",
+            "title": "Open Models Will Reach Frontier Level in Months | Nick Khami",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Nick Khami (Morph) on AI compute economics: why open-source models reaching frontier level creates demand for verifiable inference (via zk-SNARKs), how the \"Neocloud credit crunch\" plays out, and why inference clusters differ structurally from training clusters.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "ltDLbXBodRs",
+            "url": "https://youtu.be/ltDLbXBodRs",
+            "title": "Vibe Coding Is Already a Dead Market | Ivan Burazin",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Ivan Burazin (Daytona CEO) on why \"vibe coding\" platforms are saturated, how debt markets are freezing NeoClouds, and the actual cost breakdown of AI agents (CPUs dominate over model inference).",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-15T16:01:29.386723+00:00",
+        "tg_message_ids": [
+          350
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 5,
+            "scored_to_backlog": 5,
+            "backlog_size": 5,
+            "posting": 5,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "WY0cdD4gNoQ",
+            "url": "https://youtu.be/WY0cdD4gNoQ",
+            "title": "Meta’s Muse: How we launched the most successful consumer product this year | Mona Sarantakos",
+            "author": "Lenny's Podcast",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Mona Sarantakos (VP Product, Meta Superintelligence Labs) walks through Muse's launch — seven-month delay despite early start, the two activation levers that actually work, agent swarms for synthetic data, how leadership (Nat Friedman, Alex Wang, Zuckerberg) shaped the product, and the unpredicted shopping use case that drove growth.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "604T-74s3KE",
+            "url": "https://youtu.be/604T-74s3KE",
+            "title": "Full Tutorial: How to Fix AI Slop with Claude Design in 40 Minutes | Nate Parrott",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Nate Parrott (Anthropic designer) walks through Claude Design/Artifacts workflow, 5 tactics to avoid \"AI slop,\" prototyping speed, and how Anthropic tests design taste when AI can't judge it — with live demos of dashboards and motion videos.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "uAsAs8MoW9U",
+            "url": "https://youtu.be/uAsAs8MoW9U",
+            "title": "How to Build an Unforgettable Personal Brand | Chris Do",
+            "author": "The Nathan Barry Show",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Personal branding framework built on differentiation and internal identity work; covers the \"trust triangle\" for audience credibility, finding a \"voice phrase,\" and positioning against a nemesis. Mostly design/branding philosophy with one founder (Kit) as a case study.",
+            "card_slug": null
+          },
+          "4": {
+            "adapter": "youtube",
+            "source_id": "wRDKBO4WIeA",
+            "url": "https://youtu.be/wRDKBO4WIeA",
+            "title": "Why AI Research Acceleration Just Doubled | Eli Lifland & Brendan Halstead",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Eli Lifland and Brendan Halstead detail why they compressed AI research timelines based on METR and Anthropic findings — covering internal AI-driven research acceleration, gaps in recursive self-improvement models, and plausible arrival of superhuman AI researchers years ahead of estimates.",
+            "card_slug": null
+          },
+          "5": {
+            "adapter": "youtube",
+            "source_id": "mI3OCRNSLI0",
+            "url": "https://youtu.be/mI3OCRNSLI0",
+            "title": "Why Anthropic Hides Its AI R&D Speedup | Nathan Calvin",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Nathan Calvin analyzes METR evidence of Anthropic's AI R&D automation capabilities, discusses why the company keeps these methods private, examines recursive self-improvement risks, and proposes policy tools like compute caps to prevent loss of control.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-15T20:00:35.303651+00:00",
+        "tg_message_ids": [
+          351
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "zONxIHfiY9k",
+            "url": "https://youtu.be/zONxIHfiY9k",
+            "title": "Robots Will Train Mostly in Simulation by 2027 | Neil Nie",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Neil Nie (Verne Robotics) discusses V0.5 world action model for industrial robotics, GPT-6 Astra as a physical AI inflection point, on-device inference for safety, and the claim that simulation will overtake real-world data collection within a year.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
   }
 }
