@@ -77,6 +77,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-20T15:01:11.345025+00:00",
+      "tg_message_ids": [
+        471
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "0mBU9pch-SI",
+          "url": "https://youtu.be/0mBU9pch-SI",
+          "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Product lead at Anthropic walks through 10 concrete Duet use cases: email triage (400→priority-only), voice-to-prototype, interview booking automation, restaurant operations, and the eval that keeps proactive agents from being annoying; includes live demos and how Duet integrates with Claude Projects/Code.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
