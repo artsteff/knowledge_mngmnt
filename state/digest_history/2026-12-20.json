@@ -38,6 +38,45 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-20T07:00:59.489978+00:00",
+      "tg_message_ids": [
+        470
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "MtbMGFxLdb0",
+          "url": "https://youtu.be/MtbMGFxLdb0",
+          "title": "Silicon Valley Will Automate Itself in 2027 | Johnny Ho",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Perplexity co-founder Johnny Ho on Perplexity for Engineering (agent handling 80% of PRs), dogfooding differences between agent vs tool, why Silicon Valley automates faster than the rest of the world in 2027, and world understanding as the next benchmark frontier beyond math/code.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
