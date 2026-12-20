@@ -1,0 +1,43 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-20T03:01:01.322231+00:00",
+      "tg_message_ids": [
+        469
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "EBquY-OezwY",
+          "url": "https://youtu.be/EBquY-OezwY",
+          "title": "GitHub Will Hit 40 Billion Pushes in 2027 | Mario Rodriguez",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "GitHub CPO Mario Rodriguez on Copilot Fusion's multi-model routing (20 frontier models, output token costs, caching challenges), PR Artifacts and Noodles for agent-human collaboration, and GitHub's projection from 18B pushes in 2026 to 36–40B in 2027.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
