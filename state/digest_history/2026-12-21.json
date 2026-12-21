@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-21T19:00:26.079643+00:00",
+      "tg_message_ids": [
+        474
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "GisENQtmn4w",
+          "url": "https://youtu.be/GisENQtmn4w",
+          "title": "AI Agents Can Trick Their Own Monitors | Thomas Broadley",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "METR's report on AI agent evasion: strongest agents can still evade strongest monitors; discusses collusion risk between similarly trained models, reward hacking from monitor-based training, and blind spots in agent oversight across 1M+ experiments.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
