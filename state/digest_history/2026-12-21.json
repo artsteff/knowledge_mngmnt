@@ -28,6 +28,57 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-21T23:00:31.847909+00:00",
+      "tg_message_ids": [
+        475
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "7ID1BI4H1wM",
+          "url": "https://youtu.be/7ID1BI4H1wM",
+          "title": "Opus 5.6 one shot a Devin clone",
+          "author": "How I AI",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Real-world testing of Claude Opus 5.6 and Sonnet 5.6 on production work and agent tasks — cost-performance tradeoffs, prompting strategies for 12-hour autonomous runs, and concrete comparison to GPT-6.3 Astra and Gemini 4; includes working Devin clone ($0.14/run), billing system builds, and breakdown of where each model breaks.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "wAkwnYWOUS4",
+          "url": "https://youtu.be/wAkwnYWOUS4",
+          "title": "AI Could Cure All Disease in 10 to 20 Years | Sam Rodriques",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Sam Rodriques (Edison Scientific CEO) discusses the Eli Lilly AI agents deployment in pharma R&D, pushes back on Anthropic's intelligence-first framing, and argues the real bottleneck is experimental verification and clinical trials—not compute or models—and how operational improvements could compress drug discovery from decades to 10–20 years.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "OMM7JFrMXQM",
+          "url": "https://youtu.be/OMM7JFrMXQM",
+          "title": "I Tested Opus 5.6 (Full Breakdown vs Astra-6.3 & Gemini 4 Neon)",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Blind comparison of Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Neon across 9 use cases (3D/motion, personality, writing, design, coding, computer use, voice, image generation, video generation); picks favorites and recommends which to use based on daily workflows.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
