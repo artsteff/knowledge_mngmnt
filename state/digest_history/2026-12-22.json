@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-22T03:00:22.811229+00:00",
+      "tg_message_ids": [
+        476
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "nQu0h-V-FcE",
+          "url": "https://youtu.be/nQu0h-V-FcE",
+          "title": "DARPA Funds Living Brain Cells for AI Compute | Ksendzovsky",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Neurosurgeon-turned-founder describes using living neurons on electrodes as biological compute accelerators; covers $5M DARPA award, Mischief 2 video generation, Microsoft partnership, and 2027 roadmap into language and robotics.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
