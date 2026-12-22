@@ -57,6 +57,69 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-22T19:01:24.228732+00:00",
+      "tg_message_ids": [
+        478
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 3,
+          "scored_to_backlog": 3,
+          "backlog_size": 3,
+          "posting": 3,
+          "errors": [
+            "metadata-missing:FekwVGSWgtQ",
+            "metadata-missing:tIeQZAkIGbc",
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "l4qMNtV_u2g",
+          "url": "https://youtu.be/l4qMNtV_u2g",
+          "title": "Inside the Fight Against the SaaSpocalypse",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Spenser Skates on why he abandoned his first startup (500k downloads, 4% D30 retention), how that led to building Amplitude, and how AI agents are now reshaping product analytics.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "XssEjiyam-4",
+          "url": "https://youtu.be/XssEjiyam-4",
+          "title": "No AI Lab Actually Wants Full RSI | Neil Chilson",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "AI policy expert Neil Chilson, who testified before Congress on cybersecurity and agentic AI, argues regulation should focus on internal testing environments rather than development mandates, discusses national security agencies' pressure for model access, and disputes the case for RSI bans—while warning that labs' public safety statements are creating legal vulnerability.",
+          "card_slug": null
+        },
+        "3": {
+          "adapter": "youtube",
+          "source_id": "EgWnOHcr_XQ",
+          "url": "https://youtu.be/EgWnOHcr_XQ",
+          "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+          "author": "Y Combinator",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Xendit CEO on two pivots (Bitcoin remittances → e-wallet → payments API), what product-market fit felt like in practice, building modular infrastructure (\"Lego\"), scaling to $70B, and an experiments team for regulated AI.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
