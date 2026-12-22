@@ -120,6 +120,47 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-22T23:00:56.875764+00:00",
+      "tg_message_ids": [
+        479
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:FekwVGSWgtQ",
+            "metadata-missing:tIeQZAkIGbc",
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "fbLS8YrrqHE",
+          "url": "https://youtu.be/fbLS8YrrqHE",
+          "title": "A Taiwan Crisis Hits US AI Before China | Jason Hsu",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Jason Hsu (Hudson Institute) on how Washington separates AI hype from real risks, Taiwan's chip/server supply chain lobbying gaps, and how US export controls on China reshape competitive dynamics—not a deep technical dive, framed as policy/strategy briefing.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
