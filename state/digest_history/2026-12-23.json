@@ -1,0 +1,56 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-23T15:01:14.844439+00:00",
+      "tg_message_ids": [
+        480
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 2,
+          "scored_to_backlog": 2,
+          "backlog_size": 2,
+          "posting": 2,
+          "errors": [
+            "metadata-missing:FekwVGSWgtQ",
+            "metadata-missing:tIeQZAkIGbc",
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "uXWFncEexBQ",
+          "url": "https://youtu.be/uXWFncEexBQ",
+          "title": "He runs Copilot at Microsoft. Here's how he actually uses it | Jacob Andreou (Microsoft)",
+          "author": "How I AI",
+          "source_type": "video",
+          "score": 1,
+          "hook": "EVP of Copilot at Microsoft discusses why context matters more than model capability, how they restructured Copilot's UX (Office inside Copilot), and the design principles for AI coworkers — including Copilot Code for non-developers.",
+          "card_slug": null
+        },
+        "2": {
+          "adapter": "youtube",
+          "source_id": "qH1I5qr3PD4",
+          "url": "https://youtu.be/qH1I5qr3PD4",
+          "title": "Learn 95% of Claude Code in 30 Minutes (Updated for Opus 5.6)",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Claude Code walkthrough building a production app end-to-end: project setup with multi-agent teams, design-first iteration loops, Claude self-testing, and automation workflows. 35 concrete tips across 5 phases.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
