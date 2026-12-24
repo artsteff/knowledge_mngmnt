@@ -1,0 +1,45 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-24T03:01:00.258005+00:00",
+      "tg_message_ids": [
+        481
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:FekwVGSWgtQ",
+            "metadata-missing:tIeQZAkIGbc",
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "jymr3rk6YPk",
+          "url": "https://youtu.be/jymr3rk6YPk",
+          "title": "NVIDIA Will Release a 2T-Parameter Model Next Year | George Grigorev",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "NVIDIA executive discusses compute supply constraints at NeurIPS, pre-training architectural shifts (wider residuals, looping models), and upcoming model releases: 400B/20B speed-optimized variant and a 2T-parameter flagship for 2026.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
