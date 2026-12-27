@@ -57,6 +57,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-27T19:00:32.907571+00:00",
+      "tg_message_ids": [
+        485
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "DILSgalLQp0",
+          "url": "https://youtu.be/DILSgalLQp0",
+          "title": "AI Agents Are Replacing Human-First Code | Charlie Cheever",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Charlie Cheever (Expo CEO) on Exact, a low-level language designed for AI agents rather than humans; why agent-native code makes cross-platform frameworks viable; Expo's customer base now 70% AI agents.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
