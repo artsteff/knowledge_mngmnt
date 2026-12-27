@@ -28,6 +28,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-27T15:00:22.340903+00:00",
+      "tg_message_ids": [
+        484
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "2hVMu9GBxDA",
+          "url": "https://youtu.be/2hVMu9GBxDA",
+          "title": "Personal Agents, Clearly Explained for 2027: Grok Bot, Muse, Dots, Duet, Instinct | Josh Elman",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 2,
+          "hook": "a16z investor Josh Elman breaks down five personal agent products (Grok Bot, Muse, Duet, Dots, Instinct), their design tradeoffs (proactive vs. aggressive), why Siri failed, and use cases where agents work vs. don't (group chats as a cautionary example).",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
