@@ -2566,5 +2566,920 @@
         }
       }
     ]
+  },
+  "2026-11-20": {
+    "runs": [
+      {
+        "run_at": "2026-11-20T00:00:26.118481+00:00",
+        "tg_message_ids": [
+          367
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "sof3vW4mHTs",
+            "url": "https://youtu.be/sof3vW4mHTs",
+            "title": "The making of Anthropic",
+            "author": "Anthropic",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Co-founder retrospective on Anthropic's founding decisions, early technical direction, and strategic choices — no specific mechanisms, metrics, or product details named in the description.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-20T04:00:21.224312+00:00",
+        "tg_message_ids": [
+          368
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "bDUrm8UC5G4",
+            "url": "https://youtu.be/bDUrm8UC5G4",
+            "title": "Self-Driving Enterprises Will Happen in 2027 | Arnab Bose",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Asana's CPO argues organizational alignment (not raw model capability) is the bottleneck for enterprise AI deployment; shares FedEx and Washmen production results; discusses whether R&D teams expand or contract as AI scales product work.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-20T12:00:31.938447+00:00",
+        "tg_message_ids": [
+          369
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "Dx-c19qXdxM",
+            "url": "https://youtu.be/Dx-c19qXdxM",
+            "title": "Give Me 15 Minutes and I'll Make You Disgustingly Good at YouTube",
+            "author": "Jake Trinder",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Keynote covering YouTube channel growth mechanics end-to-end: idea generation, title/thumbnail strategy, scripting, recording, analytics review. Specific workflow but no mechanism detail or platform changes named in the description.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "k6e31Te-04Q",
+            "url": "https://youtu.be/k6e31Te-04Q",
+            "title": "The Only 38 Minutes You Need To Reinvent Yourself | Andrew Huberman Motivation",
+            "author": "Aerondight",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Motivational speech compilation arguing that behavior precedes emotion and waiting for readiness is counterproductive; sourced from Andrew Huberman's Rich Roll appearance on neuroplasticity and dopamine.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-20T20:00:28.790715+00:00",
+        "tg_message_ids": [
+          370
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "p-a83P3FPC4",
+            "url": "https://youtu.be/p-a83P3FPC4",
+            "title": "New! Co-Views in Public Viewcount, YouTube Audio Library Update",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 1,
+            "hook": "YouTube is adding co-views to public viewcount and introducing a co-view rate metric in Studio; Audio Library gets a redesign with new Discover page, search, unified filters, and downloaded tab.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "MsppYPIw0hg",
+            "url": "https://youtu.be/MsppYPIw0hg",
+            "title": "Inside the mind of Karl Ove Knausgård | BBC Global",
+            "author": "BBC Global",
+            "source_type": "video",
+            "score": 3,
+            "hook": "Literary biography — Knausgård on overcoming shame to write his autobiography series; BBC interview format.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-21": {
+    "runs": [
+      {
+        "run_at": "2026-11-21T04:00:20.366488+00:00",
+        "tg_message_ids": [
+          371
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "wVrEL9M7Kr4",
+            "url": "https://youtu.be/wVrEL9M7Kr4",
+            "title": "All Math and Physics Mysteries Will Fall Soon | Joshua Achiam",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Joshua Achiam (ex-OpenAI Chief Futurist) discusses Anthropic's Riemann hypothesis breakthrough, superintelligence timelines and compute costs, Trump-Xi AI guardrails, AI-driven cyberattack risks, and US chip export controls on China.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-21T08:00:25.496343+00:00",
+        "tg_message_ids": [
+          372
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "ym4FXxNOtzo",
+            "url": "https://youtu.be/ym4FXxNOtzo",
+            "title": "Hackers Don’t Need New Exploits to Win With AI | Horizon3 CTO",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Horizon3 CTO explains how AI-enabled attackers are industrializing exploitation of *existing* vulnerabilities rather than developing new exploits; discusses autonomous offensive security, cyber debt, and why enterprises face bigger near-term risk than consumers.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-21T16:00:30.919335+00:00",
+        "tg_message_ids": [
+          373
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "6AGiv77-OaU",
+            "url": "https://youtu.be/6AGiv77-OaU",
+            "title": "Fandom is the Antidote to Taste |  Allegra Roseberg",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Fandom researcher Allegra Rosenberg traces fan culture from Star Trek vidding to TikTok edits, discusses AO3 as a scraping target for LLM training, the rise of AI-generated fan fiction, and how fandom communities resist algorithmic curation.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-21T20:00:29.540054+00:00",
+        "tg_message_ids": [
+          374
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "cyUOnxY-Llo",
+            "url": "https://youtu.be/cyUOnxY-Llo",
+            "title": "Grammarly Runs 100 Billion LLM Calls a Week | Superhuman",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Superhuman CEO on embedding agents into existing workflows (solving enterprise adoption friction), Grammarly's custom LLM infrastructure running 100B calls/week, measuring human-agent productivity, and predicted 100x inference growth in the next year.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-26": {
+    "runs": [
+      {
+        "run_at": "2026-11-26T04:00:48.459155+00:00",
+        "tg_message_ids": [
+          390
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": [
+              "metadata-missing:DPDk-sxFV7o",
+              "metadata-missing:PfTcgYwW14E",
+              "metadata-missing:oZYpzQQAnFw",
+              "metadata-missing:H43e72-2aAs",
+              "metadata-missing:UTbos4lQEUY"
+            ]
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "sUk0W9vr7JY",
+            "url": "https://youtu.be/sUk0W9vr7JY",
+            "title": "AI Exploit Windows Have Dropped to Minutes | Jeetu Pate",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Cisco's Jeetu Patel discusses Shirudo, an open-source eBPF-based defense system built with OpenAI that autonomously blocks exploit paths in minutes while patches are tested; covers how autonomous agents change enterprise security posture and why trust infrastructure matters for scaling AI agents.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "131U-mttc0Y",
+            "url": "https://youtu.be/131U-mttc0Y",
+            "title": "Generative Brain Models Will Arrive in 12 Months | UCSF",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "UCSF neurosurgeon Eddie Chang discusses neural recordings showing the brain plans speech 250ms before vocalization, and frames the BCI industry shift from hardware-focused to generative world models of neural activity as the path to embodied interfaces by 2030.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-26T20:00:46.970840+00:00",
+        "tg_message_ids": [
+          391
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": [
+              "metadata-missing:DPDk-sxFV7o",
+              "metadata-missing:PfTcgYwW14E",
+              "metadata-missing:oZYpzQQAnFw",
+              "metadata-missing:H43e72-2aAs",
+              "metadata-missing:UTbos4lQEUY"
+            ]
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "tcZNt0N9J1s",
+            "url": "https://youtu.be/tcZNt0N9J1s",
+            "title": "Frontier AI Models Will Never Have Real Taste | Canva",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Canva's Head of Ecosystem walks through the general availability launch of their MCP server, REST API, and CLI for AI agents; discusses why specialized visual models (Craft, Brush) outperform general LLMs on taste and typography; and explains positioning as design infrastructure for agent-native workflows.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-24": {
+    "runs": [
+      {
+        "run_at": "2026-11-24T00:00:25.318963+00:00",
+        "tg_message_ids": [
+          382
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "29DOuy9Mvw4",
+            "url": "https://youtu.be/29DOuy9Mvw4",
+            "title": "what building a $3 million/year youtube business actually looks like",
+            "author": "AlexanderTheCreate",
+            "source_type": "video",
+            "score": 1,
+            "hook": "First-hand breakdown of YouTube creator economics at $3M ARR — likely covers channel metrics, monetization mix (AdSense, sponsorships, products), growth trajectory, and platform algorithm mechanics from a creator building a sustainable business.",
+            "card_slug": "what-building-a-3-millionyear-youtube-business-actually-look",
+            "card_path": "summaries/what-building-a-3-millionyear-youtube-business-actually-look.md"
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "H7Daly20npA",
+            "url": "https://youtu.be/H7Daly20npA",
+            "title": "AI Agents Will Be Mandatory in 1 Year | Glenn Solomon",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Glenn Solomon (Notable Capital, early Anthropic investor) on why AI coding agents accelerate rather than replace developers, the IPO timing, and why startups must ship product improvements faster than frontier models advance to avoid obsolescence.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-24T04:00:21.650291+00:00",
+        "tg_message_ids": [
+          383
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "jKez48toV3U",
+            "url": "https://youtu.be/jKez48toV3U",
+            "title": "Anthropic’s IPO Means GPU Prices Will Keep Rising | Modal",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Modal CEO on Anthropic's IPO implications for GPU pricing, Modal's 400x sandbox revenue growth, inference-vs-training demand shift, and which AI applications will break out in the next 12 months.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-24T08:00:34.808524+00:00",
+        "tg_message_ids": [
+          384
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "CN8c1edTCew",
+            "url": "https://youtu.be/CN8c1edTCew",
+            "title": "Head of Instagram Reveals How the Top 1% Actually Work With AI",
+            "author": "Silicon Valley Girl",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Adam Mosseri (Head of Instagram) walks through his personal AI stack: email writing with learned voice patterns, meeting briefing systems, shared memory across tools, and decision stress-testing. Also covers Instagram's engagement metrics, what views actually measure, Trial Reels design intent, and creator feedback loops.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "Bv5ZTghjx0E",
+            "url": "https://youtu.be/Bv5ZTghjx0E",
+            "title": "AI Cyberattacks Have Jumped 5x in the Last Year | Wiz",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Wiz researchers discuss training Gemini 4 for autonomous penetration testing, claiming frontier models now outperform human security experts; they correlate a 4-5x surge in cyber incidents to AI-enabled attacks. Speed vs. creativity in exploit generation; defensive implications for companies.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-24T16:00:31.663855+00:00",
+        "tg_message_ids": [
+          385
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "7I8B7CQky0Y",
+            "url": "https://youtu.be/7I8B7CQky0Y",
+            "title": "Learn 95% of Google Antigravity in 17 Minutes (with Gemini 4 Neon)",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Tutorial on Google's Antigravity platform (appears to be an agentic framework) using Gemini 4 Neon — covers setup, orchestration with voice mode, building a reusable skill for video explainers, iteration with swarm/multi-agent patterns, and deployment to GitHub.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-24T20:00:27.986193+00:00",
+        "tg_message_ids": [
+          386
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "okO9m1eRYTY",
+            "url": "https://youtu.be/okO9m1eRYTY",
+            "title": "Variety Content on YouTube - Watch this First!",
+            "author": "Creator Insider",
+            "source_type": "video",
+            "score": 1,
+            "hook": "YouTube's Head of Content Strategy explains variety content mechanics: finding an anchor point that connects disparate topics, managing audience expectations across experiments, packaging variety into unified formats, and when experimentation crosses into channel damage.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-25": {
+    "runs": [
+      {
+        "run_at": "2026-11-25T04:00:26.470420+00:00",
+        "tg_message_ids": [
+          387
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "mrYiJsfJWLk",
+            "url": "https://youtu.be/mrYiJsfJWLk",
+            "title": "AI Will Cure Disease and Push Space Frontiers | Sangeen Zeb",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Google Ventures partner discusses Sierra's $30B Series F valuation and enterprise growth trajectory; explores AI applications in healthcare, legal, and drug discovery through portfolio companies including Harvey and Isomorphic Labs.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "uE96N6rF7M4",
+            "url": "https://youtu.be/uE96N6rF7M4",
+            "title": "Why Vibe Coding Won’t Kill SaaS | Sukhinder Singh Cassidy",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Xero CEO on small business AI adoption patterns, why traditional SaaS won't be disrupted by \"vibe coding,\" market volatility in frontier AI spending, and enterprise vs SMB AI bifurcation forecast for 2027.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-25T16:00:41.891519+00:00",
+        "tg_message_ids": [
+          388
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 4,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "HnUtw3IWT3k",
+            "url": "https://youtu.be/HnUtw3IWT3k",
+            "title": "Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Blind benchmark across six frontier models (GPT-6.2, Claude Opus/Fable, Gemini Neon/Carbon) on 25 tasks; introduces \"Annoyance Bench\" eval built from agent session data; covers coding, creative, prototyping, speed-cost tradeoffs.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "ofPqO5CF4TU",
+            "url": "https://youtu.be/ofPqO5CF4TU",
+            "title": "Anthropic’s Margins Are Being Squeezed | Tomasz Tunguz",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Tomasz Tunguz analyzes AI lab unit economics post-Anthropic IPO: GPU costs rising, token prices falling, margin compression; predicts US compute bottleneck forces token imports by 2028–30; local models handling 90% of laptop tasks.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "IeNjttIZtzo",
+            "url": "https://youtu.be/IeNjttIZtzo",
+            "title": "Can True Art Survive the YouTube Algorithm?",
+            "author": "Colin and Samir",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Max Joseph (editor of Casey Neistat's \"Make It Count\") discusses how the YouTube algorithm rewards repetition vs. artistic integrity, the history of that 2012 Nike video's impact on the creator economy, and practical advice for artists navigating algorithmic constraints.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-25T20:00:56.040427+00:00",
+        "tg_message_ids": [
+          389
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": [
+              "metadata-missing:DPDk-sxFV7o",
+              "metadata-missing:PfTcgYwW14E",
+              "metadata-missing:oZYpzQQAnFw",
+              "metadata-missing:H43e72-2aAs",
+              "metadata-missing:UTbos4lQEUY"
+            ]
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "TDsj70D7Qoo",
+            "url": "https://youtu.be/TDsj70D7Qoo",
+            "title": "AI Agents Will Create More Bullshit Jobs | Tejas Bhakta",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Tejas Bhakta (Morph CEO) on multi-agent orchestration mechanics, GPU economics and prepay contract traps, AMD viability for inference, and the job market impact of frontier models on software engineers.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "ND8-9fOe9Hg",
+            "url": "https://youtu.be/ND8-9fOe9Hg",
+            "title": "OpenAI Models Run 15% Better in Codex | Ankur Goyal",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Ankur Goyal (Braintrust CEO) discusses Patterns, an AI observability agent for debugging; enterprise adoption trends including open-weight model gains and OpenAI's 15% performance edge in Codex; and predictions on enterprise data center builds.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-22": {
+    "runs": [
+      {
+        "run_at": "2026-11-22T00:00:22.563559+00:00",
+        "tg_message_ids": [
+          375
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "Ahi52SdK588",
+            "url": "https://youtu.be/Ahi52SdK588",
+            "title": "Congress Has a 60% Chance of Passing an RSI Ban | Peter Wildeford",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Policy forecaster breaks down bipartisan RSI ban efforts in Congress (60% passage odds) and California, plus analysis of AI-discovered vulnerabilities causing infrastructure outages from rushed patches.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-22T12:00:36.905515+00:00",
+        "tg_message_ids": [
+          376
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "y1_VXQrOos4",
+            "url": "https://youtu.be/y1_VXQrOos4",
+            "title": "Matthew McConaughey: The Art of Living a Meaningful Life",
+            "author": "Daily Stoic",
+            "source_type": "video",
+            "score": 3,
+            "hook": "McConaughey discusses poetry, stoicism, and personal values with Ryan Holiday; covers meaning-making, saying no, and authenticity.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-22T16:00:45.892863+00:00",
+        "tg_message_ids": [
+          377
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 3,
+            "backlog_size": 3,
+            "posting": 3,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "Ka2c-DGJvWc",
+            "url": "https://youtu.be/Ka2c-DGJvWc",
+            "title": "What Should Engineers Do When AI Writes All the Code | Charles Lamanna (EVP Microsoft)",
+            "author": "Peter Yang",
+            "source_type": "video",
+            "score": 1,
+            "hook": "Charles Lamanna (Microsoft EVP for Copilot) on how engineering changes when AI writes code—context as the bottleneck, agents as the harshest customers, why alignment beats building speed, and rebuilding Office around Copilot.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "KVYdy65dt0s",
+            "url": "https://youtu.be/KVYdy65dt0s",
+            "title": "Frontier AI Models Score Just 34% on Real RSI | Abundant",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Abundant releases Frontier RSI benchmark testing whether frontier models (Gemini, Claude, OpenAI) can recursively self-improve on real LLM development tasks—kernel optimization, post-training, inference—with results showing 34% performance; discusses why existing RSI benchmarks use toy problems and founders' view that alignment and capabilities are orthogonal.",
+            "card_slug": null
+          },
+          "3": {
+            "adapter": "youtube",
+            "source_id": "hRtmV1mCBSE",
+            "url": "https://youtu.be/hRtmV1mCBSE",
+            "title": "The new rules of product management in the AI era | Sherif Mansour (Head of AI, Atlassian)",
+            "author": "Lenny's Podcast",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Sherif Mansour (Atlassian, 17y) on PM craft in AI: shared brain as core job, GM/scientist/artist PM archetypes, why direction (not throughput) is now the bottleneck, hiring juniors in an AI world, manager mistakes, and working with strong founders.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-22T20:00:26.626068+00:00",
+        "tg_message_ids": [
+          378
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 1,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "RmCo_l4SFgQ",
+            "url": "https://youtu.be/RmCo_l4SFgQ",
+            "title": "Humanoid Robots Are the Wrong Form Factor | Ajay Agarwal",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Bain Capital partner argues humanoid robots are the wrong form factor for the next decade; discusses why coding agents are commoditizing software moats like CUDA and pushing founders toward physical industries instead.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
+  },
+  "2026-11-23": {
+    "runs": [
+      {
+        "run_at": "2026-11-23T00:00:37.074227+00:00",
+        "tg_message_ids": [
+          379
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 3,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "m0nDEOUj88k",
+            "url": "https://youtu.be/m0nDEOUj88k",
+            "title": "I Asked A Marketing Genius What Actually Makes People Buy",
+            "author": "Simon Squibb",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Rory Sutherland (Ogilvy, 40 years) on brand psychology: how to make offers easy to accept, why trends spread, memorability, naming strategy, differentiation vs. competition, premium positioning.",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "IP6vSOdziGM",
+            "url": "https://youtu.be/IP6vSOdziGM",
+            "title": "Rory Sutherland: The Surprising Power of Irrational Leadership | HR4Leadership 2026",
+            "author": "Srdjan Vukcevic | Gentle Provocation",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Rory Sutherland on psychological reframing as competitive advantage—psychology as the abandoned variable, pricing as perception (Nespresso, Pampers), reframing problems (range anxiety vs. waiting), reverse benchmarking (Buc-ee's, Eleven Madison Park), and why founder-led businesses outperform on bold bets.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-23T16:00:33.806806+00:00",
+        "tg_message_ids": [
+          380
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 2,
+            "backlog_size": 2,
+            "posting": 2,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "DuYVOYsoJcw",
+            "url": "https://youtu.be/DuYVOYsoJcw",
+            "title": "He built a personal AI Chief of Staff with OpenClaw",
+            "author": "How I AI",
+            "source_type": "video",
+            "score": 1,
+            "hook": "CTO built a multi-agent system (OpenClaw) that handles approvals, email triage, food ordering, travel, and smart home automation; covers soul files and subagent architecture, guardrails design, and cost tradeoff between GLM 5.3 Flash (~local) vs Anthropic ($500–600/month).",
+            "card_slug": null
+          },
+          "2": {
+            "adapter": "youtube",
+            "source_id": "iDZqdw0W1uM",
+            "url": "https://youtu.be/iDZqdw0W1uM",
+            "title": "AI Will Soon Generate New Movies Live in Your Living Room",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Reactor CEO discusses PixVerse R2 (real-time world model for interactive generation), robotics integration with Runway ML, and how Hollywood studios are using live generation to let audiences explore existing franchises—moving from passive video generation to interactive experiences.",
+            "card_slug": null
+          }
+        }
+      },
+      {
+        "run_at": "2026-11-23T20:00:31.435173+00:00",
+        "tg_message_ids": [
+          381
+        ],
+        "tg_post_ok": true,
+        "adapters": {
+          "youtube": {
+            "fetched": 2,
+            "scored_to_backlog": 1,
+            "backlog_size": 1,
+            "posting": 1,
+            "errors": []
+          }
+        },
+        "digest_map": {
+          "1": {
+            "adapter": "youtube",
+            "source_id": "MAngqVza390",
+            "url": "https://youtu.be/MAngqVza390",
+            "title": "Massive AI Data Centers Will Shift to Modular Compute | Palantir",
+            "author": "MTS ",
+            "source_type": "video",
+            "score": 2,
+            "hook": "Palantir's approach to sovereign AI infrastructure via edge models and modular data centers; why massive centralized compute faces political/local backlash and how distributed \"compute co-ops\" could reshape the industry; role of forward deployed engineers in bridging exec vision to on-the-ground execution.",
+            "card_slug": null
+          }
+        }
+      }
+    ]
   }
 }
