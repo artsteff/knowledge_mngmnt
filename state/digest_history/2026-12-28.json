@@ -28,6 +28,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-28T15:00:29.049504+00:00",
+      "tg_message_ids": [
+        487
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "8-PWQD1OAfk",
+          "url": "https://youtu.be/8-PWQD1OAfk",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "author": "How I AI",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Loom rebuilt its Mac app in 6 weeks with a 3-person team using Claude and Cursor. Covers concrete workflows: debug panels as prompts, designers shipping code via Figma-to-code, handling 50k-line PRs, custom AI skills for production diagnostics.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
