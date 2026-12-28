@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-28T03:00:23.305489+00:00",
+      "tg_message_ids": [
+        486
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "z6WbjqsCENs",
+          "url": "https://youtu.be/z6WbjqsCENs",
+          "title": "Why RSI Takeoff Will Be Slower Than You Think | Abundant",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Andre Fu discusses why recursive self-improvement (RSI) takeoff will be slower than expected due to RL data bottlenecks, introduces Incident Arena (a benchmark showing coding models struggle with real production incidents), and presents Agentic World Modeling work using LLMs as RL environment simulators.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
