@@ -57,6 +57,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-28T19:00:24.317723+00:00",
+      "tg_message_ids": [
+        488
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "QrGW2dO50QE",
+          "url": "https://youtu.be/QrGW2dO50QE",
+          "title": "We Are Already Way Past AGI | Jeff Wang",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 1,
+          "hook": "Jeff Wang (Cognition) on agent teams replacing task delegation: 95% of internal work initiated by agents, $1.5B Citi ROI case, and why practical AGI threshold is already crossed.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
