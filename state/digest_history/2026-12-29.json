@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-29T03:00:22.571130+00:00",
+      "tg_message_ids": [
+        489
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "lcGIV01vzPE",
+          "url": "https://youtu.be/lcGIV01vzPE",
+          "title": "Static AI Benchmarks Can’t Measure Real Learning | NeurIPS",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "NeurIPS talk on why static benchmarks fail to measure continual learning; Snorkel AI and UC Berkeley researchers present Continual Learning Bench (long-horizon sequences vs. isolated tasks) and Snorkel's $30M commitment to open-source benchmark red-teaming.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
