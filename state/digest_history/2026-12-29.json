@@ -28,6 +28,48 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-29T19:01:22.995997+00:00",
+      "tg_message_ids": [
+        490
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:7cQoFzeD5Fk",
+            "metadata-missing:FekwVGSWgtQ",
+            "metadata-missing:tIeQZAkIGbc",
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "I0FtrWmzwQg",
+          "url": "https://youtu.be/I0FtrWmzwQg",
+          "title": "3 Founder Journeys From Taipei To Silicon Valley",
+          "author": "Y Combinator",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Three Taiwanese founders (Adeel and Al Yang, Jeff Chang) discuss paths to YC, pivots (SafeBase case study), product-market fit discovery, and YC's lessons on focus and customer obsession.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
