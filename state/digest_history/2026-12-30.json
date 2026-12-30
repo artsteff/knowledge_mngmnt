@@ -41,6 +41,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-30T19:00:24.133120+00:00",
+      "tg_message_ids": [
+        492
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "SN7d-mgM1Vo",
+          "url": "https://youtu.be/SN7d-mgM1Vo",
+          "title": "The AI Race Is Now an Energy Race | Manuel Zarfl",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "YC founder building immersion-cooled data centers in offshore steel risers powered by stranded natural gas; argues AI bottleneck is energy supply, not compute; targets 2028 commercial deployment.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
