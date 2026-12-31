@@ -57,6 +57,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2026-12-31T23:00:21.687994+00:00",
+      "tg_message_ids": [
+        495
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "h9Jp3kXIS1g",
+          "url": "https://youtu.be/h9Jp3kXIS1g",
+          "title": "US Firms Are Weighing Open-Weight AI | Alex Polozov",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "NeurIPS 2026 discussion on open-weight model capability convergence with frontier labs, Reflection AI's Beam/Beam 2 releases, and pre-training scaling trends — but description names no specific numbers, benchmark gaps, or technical mechanisms.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
