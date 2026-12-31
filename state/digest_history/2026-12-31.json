@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "run_at": "2026-12-31T03:00:22.793103+00:00",
+      "tg_message_ids": [
+        493
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "0zFIImVQnjc",
+          "url": "https://youtu.be/0zFIImVQnjc",
+          "title": "Perplexity Alone Won’t Predict AGI Scaling | Tom Burns",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Tom Burns (Aleph Alpha) on why perplexity alone doesn't predict final model capabilities, the systematic length bias in standard metrics that skews scaling decisions, and OpenEuroLLM's \"prior bits per byte\" approach to fix it. Pre-training back in focus at NeurIPS 2026.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
