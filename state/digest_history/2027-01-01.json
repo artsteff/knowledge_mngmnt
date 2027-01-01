@@ -1,0 +1,47 @@
+{
+  "runs": [
+    {
+      "run_at": "2027-01-01T07:01:10.483222+00:00",
+      "tg_message_ids": [
+        496
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": [
+            "metadata-missing:qLCH1zF0KhE",
+            "metadata-missing:7cQoFzeD5Fk",
+            "metadata-missing:FekwVGSWgtQ",
+            "metadata-missing:tIeQZAkIGbc",
+            "metadata-missing:lOchDSGTuNg",
+            "metadata-missing:0e_berkS3J8",
+            "metadata-missing:hKvetcZ-kpU",
+            "metadata-missing:DGI4vucR71w",
+            "metadata-missing:abT9Ash5UpQ",
+            "metadata-missing:up1xuwn_euk",
+            "metadata-missing:PfTcgYwW14E",
+            "metadata-missing:oZYpzQQAnFw",
+            "metadata-missing:H43e72-2aAs"
+          ]
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "d5uphFZPono",
+          "url": "https://youtu.be/d5uphFZPono",
+          "title": "I Tested Grok 5 (Full Breakdown vs Opus 5.6, Astra 6.3 & Neon)",
+          "author": "Peter Yang",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Empirical comparison of Grok 5 against Opus 5.6, Astra 6.3, and Gemini 4 Neon across 3D/motion, coding, design, writing, and personality with side-by-side outputs; Grok 5 wins overall but not in every category.",
+          "card_slug": null
+        }
+      }
+    }
+  ]
+}
