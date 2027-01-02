@@ -28,6 +28,35 @@
           "card_slug": null
         }
       }
+    },
+    {
+      "run_at": "2027-01-02T19:00:24.381858+00:00",
+      "tg_message_ids": [
+        498
+      ],
+      "tg_post_ok": true,
+      "adapters": {
+        "youtube": {
+          "fetched": 1,
+          "scored_to_backlog": 1,
+          "backlog_size": 1,
+          "posting": 1,
+          "errors": []
+        }
+      },
+      "digest_map": {
+        "1": {
+          "adapter": "youtube",
+          "source_id": "W2iG4cs6D2o",
+          "url": "https://youtu.be/W2iG4cs6D2o",
+          "title": "ChatGPT Couldn’t Read Its Own Token Vocabulary | Matthew Watkins",
+          "author": "MTS ",
+          "source_type": "video",
+          "score": 2,
+          "hook": "Deep dive into \"glitch tokens\" — junk strings like SolidGoldMagikarp that ended up in GPT-3 and GPT-J embedding space, causing hallucinations (\"distribute\") and unexpected behaviors (insults, paranoid outputs in base models). Covers why they occurred, how newer models handle them differently, and lessons for modern AI systems.",
+          "card_slug": null
+        }
+      }
     }
   ]
 }
